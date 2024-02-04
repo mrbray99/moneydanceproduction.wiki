@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>Objects
+[Home](Home)>[Moneydance](Moneydance-Information)>Objects
 
 # Moneydance Objects
 
