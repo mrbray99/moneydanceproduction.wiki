@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>Object Model
+[Home](Home)>[Moneydance](Moneydance-Information)>Object Model
 
 Here is a derived Object Model.  It shows the relationship between the various data objects within Moneydance.  If you wish to see the contents of your file install the **File Display** extension found in the source of this repository.  It will allow you to traverse the data model.
 
