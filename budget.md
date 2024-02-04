@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen)>[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)>Select Budget
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Select Budget
 
 Before you can use this extension you need to create your budgets within Moneydance.  Use Tools->Budget Manager and create a new entry with the appropriate period type.  **Note:** do not choose **Mixed** as this the 'old' style Budget and is not supported by this extension.
 
@@ -18,4 +18,4 @@ The parameters will be read from the named file(3).  If you wish to use a differ
 
 Click on **Enter Expense Values** (5) or **Enter Income Values** (6).  Click on **Close** (7) to leave the extension
 
-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/values)
+[Next](https://github.com/mrbray99/moneydanceproduction/wiki/values)

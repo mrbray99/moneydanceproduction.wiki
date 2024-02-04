@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>Security Price Load
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>Security Price Load
 
 # Welcome
 
@@ -24,4 +24,4 @@ These extensions are provided in a normal Moneydance extension file (.mxt)
 
 ## Use
 
-This wiki has an overview of how to use these extensions. Start with the [Format](https://bitbucket.org/mikerb/moneydance-2019/wiki/Security Price Load Format)
+This wiki has an overview of how to use these extensions. Start with the [Format](https://github.com/mrbray99/moneydanceproduction/wiki/Security Price Load Format)

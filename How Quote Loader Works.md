@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Quote Loader](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader)>How Quote Loader Works
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader)>How Quote Loader Works
 
 # Introduction #
 Quote Loader is an automated way of reading price data from web pages.  It provides access to security prices and currency rates available from ft.com and finance,yahoo.com.  
@@ -25,4 +25,4 @@ If you wish to reload the prices for any particular security use the MoneyDance 
 
 ** Historical prices are not loaded if you use the source FT or Yahoo.**
 
-[Back](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader)
+[Back](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader)

@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Quote Loader](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader)>Price and Control Options
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader)>Price and Control Options
 
 Before you run the Quote Loader you need to set up your securities/currencies with the correct Ticker/ID to allow the program to interrogate the chosen Source.
 
@@ -25,7 +25,7 @@ To select an Exchange left click on the Exchange field for the chosen line **and
 Select the required exchange and click on OK.  The exchange code will appear in the Exchange field.
 
 
-The current list of Exchanges can be found [here](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Exchanges).  If you wish to see the generated ticker code, **left click on the Exchange field and then right click on it.**  You will be presented with the following popup Menu:
+The current list of Exchanges can be found [here](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Exchanges).  If you wish to see the generated ticker code, **left click on the Exchange field and then right click on it.**  You will be presented with the following popup Menu:
 
 ![quoteloadexchangeright.JPG](https://bitbucket.org/repo/K6egeG/images/4169082257-quoteloadexchangeright.JPG)
 
@@ -57,8 +57,8 @@ You then need to select which prices you wish to update into MoneyDance.  Either
 
 Note: Quote Loader only retrieves missed prices since the last 'Price Date'.
 
-Button 18 will export the selected prices to a .csv file (see [Selection Criteria](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Selection Criteria)).  **Note:** You must have selected the required prices before hand.  You do not have to save the prices.  If you use this and have 'Export on Save' set you will get 2 files with slightly different times.
+Button 18 will export the selected prices to a .csv file (see [Selection Criteria](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Selection Criteria)).  **Note:** You must have selected the required prices before hand.  You do not have to save the prices.  If you use this and have 'Export on Save' set you will get 2 files with slightly different times.
 
 Button (19) will close the program.
 
-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Selection Criteria)-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Exchanges)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Selection Criteria)-[Next](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Exchanges)

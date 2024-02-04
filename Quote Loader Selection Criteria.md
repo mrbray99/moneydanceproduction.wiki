@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Quote Loader](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader)>Selection Criteria
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader)>Selection Criteria
 
 The Quote Loader can handle three types of quotations:
 
@@ -49,4 +49,4 @@ ticker,name,price,trade date,volume
 
 The price will always have a period as the decimal point as the file is a comma separated value file.
 
-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Run Options)-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Price Options)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Run Options)-[Next](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Price Options)

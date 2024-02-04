@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>Extensions
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>Extensions
 # Moneydance Extensions Developed by Mike Bray
 
 A number of Extensions have been developed to help with understanding Moneydance and adding features not readily available in the standard product.
@@ -11,11 +11,11 @@ The information presented here is relevant for Moneydance 2019 only.  If you are
 
 The extensions available are:
 
-1. A [Budget Generator](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance. Latest build 3009.
+1. A [Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance. Latest build 3009.
 
-2. [File Display](https://bitbucket.org/mikerb/moneydance-2019/wiki/File Display) - if you are developing extensions for Moneydance and you wish to understand the contents of your file, this extension displays the contents of the current file. Latest Build 3036.
+2. [File Display](https://github.com/mrbray99/moneydanceproduction/wiki/File Display) - if you are developing extensions for Moneydance and you wish to understand the contents of your file, this extension displays the contents of the current file. Latest Build 3036.
 
-3. [Security Price/History Load](https://bitbucket.org/mikerb/moneydance-2019/wiki/Security Price Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices. Latest Builds 3036.
+3. [Security Price/History Load](https://github.com/mrbray99/moneydanceproduction/wiki/Security Price Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices. Latest Builds 3036.
 
 4. [Security Transaction Load](Security Transaction Load) - loads transactions from investment and security accounts using a .csv file. Latest Build 3036.
 
@@ -39,7 +39,7 @@ Each Extension stores preferences in a file in the data directory of the current
 
 ## Parameter Files
 
-In addition to the Preferences certain extensions store parameters in other files.  This data needs to be saved by the user.  Each extension that uses such a file will have a 'Save Parameters' button. See [Parameters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Parameters) for the names of the various files created.
+In addition to the Preferences certain extensions store parameters in other files.  This data needs to be saved by the user.  Each extension that uses such a file will have a 'Save Parameters' button. See [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Parameters) for the names of the various files created.
 
 ## Download
 
@@ -51,7 +51,7 @@ The Quote Loader extension is now available from The Infinite Kind via the 'Mana
 
 To install any extension please do the following:
 
-1. Download the chosen extension from the  ([Downloads folder](https://bitbucket.org/mikerb/moneydance-2019/downloads/)). **Note:** There are some old versions of Quote Loader in this directory, the current one is 'securityquoteload.mxt'. If you wish to install an earlier version download it and change the name to 'securityquoteload.mxt'.
+1. Download the chosen extension from the  ([Downloads folder](https://github.com/mrbray99/moneydanceproduction/downloads/)). **Note:** There are some old versions of Quote Loader in this directory, the current one is 'securityquoteload.mxt'. If you wish to install an earlier version download it and change the name to 'securityquoteload.mxt'.
 2. Start Moneydance
 3. Select Extensions/Manage Extensions from the menu
 4. Click on Add From File

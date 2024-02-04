@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen)>[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)>[Enter Values](https://bitbucket.org/mikerb/moneydance-2019/wiki/values)>Enter Items
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>[Enter Values](https://github.com/mrbray99/moneydanceproduction/wiki/values)>Enter Items
 
 # Enter Budget Items
 
@@ -22,7 +22,7 @@ The table looks like this:
     * Quarterly - once every 3 months
     * Annual - once a year
 6. Start Date - the date the expenses/income starts.  The date will be changed to the period of the Budget that the Start Date falls in, for example if the Moneydance budget period is monthly this will be changed to the first of the month of the start date.
-7. RPI - This percentage is added to the Budget RPI to calculate an overall RPI for this item.  It can be negative (see [RPI](https://bitbucket.org/mikerb/moneydance-2019/wiki/rpi)
+7. RPI - This percentage is added to the Budget RPI to calculate an overall RPI for this item.  It can be negative (see [RPI](https://github.com/mrbray99/moneydanceproduction/wiki/rpi)
 8. Year 1 amount - the total of amounts that occur between the Start Date of the category and the End Date of the budget.  When the Years is 2 or 3 then there will be more columns showing the amounts for those years.
 
 You can use previous budget or actual amounts.  The total values for the previous period are totaled and then divided by the number of actual repeats in the period.  For example if your start and end days cover one year and the period for the line (field(5)) is monthly the total for the previous period will be divided by 12.  To access these figures select the amount you are interested in (it will turn Yellow) and right click.  Two menu choices are presented:
@@ -31,4 +31,4 @@ You can use previous budget or actual amounts.  The total values for the previou
 
 Select the appropriate entry.
 
-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/header)-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/buttons)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/header)-[Next](https://github.com/mrbray99/moneydanceproduction/wiki/buttons)

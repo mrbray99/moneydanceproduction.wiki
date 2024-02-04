@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Security Transaction Load](Security Transaction Load)>View Security Transactions
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Transaction Load](Security Transaction Load)>View Security Transactions
 
 ## View Security Transactions
 
@@ -18,4 +18,4 @@ Only rows that have no colours can be selected (5).  You can select all availabl
 
 Once you have selected the rows to process click on **Generate Transactions** (7).
 
-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/Security Transaction Load Introduction)-[Next](Generate Transactions)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/Security Transaction Load Introduction)-[Next](Generate Transactions)

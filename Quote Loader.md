@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>Quote Loader
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>Quote Loader
 
 Welcome to the wiki for the Moneydance Quote Loader Extension. This extension has been built to help users overcome the issues created by the closing down of the Yahoo Finance API and the throttling of the Alpha Advantage free service. The extension is a collaboration between myself (Mike Bray), the developer of the hleofxquotes standalone program and Derek Kent.
 
@@ -6,7 +6,7 @@ Welcome to the wiki for the Moneydance Quote Loader Extension. This extension ha
 
 **Please note: This extension uses 'screen scraping' to capture the prices, i.e it mimics a user and copies the price from the web page.  The two sources, FT.com and Yahoo.com provide the prices for free as long as you are using the data for your own personal use.  Should they change their policies this extension may stop working.  Please do not use the data obtained from this extension for commercial gain.**
 
-**PLEASE READ [THIS](https://bitbucket.org/mikerb/moneydance-2019/wiki/How Quote Loader Works) ABOUT HOW QUOTE LOADER WORKS BEFORE USING BUILD 3025 OR LATER.**
+**PLEASE READ [THIS](https://github.com/mrbray99/moneydanceproduction/wiki/How Quote Loader Works) ABOUT HOW QUOTE LOADER WORKS BEFORE USING BUILD 3025 OR LATER.**
 
 To use select Quote Loader from the extensions menu.
 
@@ -37,11 +37,11 @@ The screen is in three sections:
 
 These are described on the following pages:
 
-* [Run Options](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Run Options)
-* [Selection Criteria](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Selection Criteria )
-* [Price Options and Control Buttons](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Price Options)
+* [Run Options](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Run Options)
+* [Selection Criteria](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Selection Criteria )
+* [Price Options and Control Buttons](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Price Options)
 
 ## Further Reading
 
 You can find more information in the PDFs and video written by Derek Kent. You will find them in 
-The [download](https://bitbucket.org/mikerb/moneydance-2019/downloads) folder.
+The [download](https://github.com/mrbray99/moneydanceproduction/downloads) folder.

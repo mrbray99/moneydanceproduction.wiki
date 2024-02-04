@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget-gen)>[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)>Add Categories
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Add Categories
 
 # Adding Categories
 
@@ -14,4 +14,4 @@ A list of available categories is presented:
 
 Just click on the categories you wish to add and click on Add Selected.
 
-[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)-[Buttons](https://bitbucket.org/mikerb/moneydance-2019/wiki/buttons)
+[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)-[Buttons](https://github.com/mrbray99/moneydanceproduction/wiki/buttons)

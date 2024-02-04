@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>QIF Loader
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>QIF Loader
 # Welcome
 
 Welcome to the wiki for the Moneydance QIF File Loader Extension
@@ -40,6 +40,6 @@ Click on 'Save Transactions'.
 
 The extension is provided in a normal Moneydance extension file (.mxt)
 
-* Download the qifloader.mxt file from the downloads folder in this repository by clicking  [here](https://bitbucket.org/mikerb/moneydance-2019/downloads)
+* Download the qifloader.mxt file from the downloads folder in this repository by clicking  [here](https://github.com/mrbray99/moneydanceproduction/downloads)
 
 * Use the Moneydance Extension->Manage Extensions->Add From File to add the extension

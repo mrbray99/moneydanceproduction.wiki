@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen)>Introduction
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>Introduction
 
 # Introduction
 
@@ -10,11 +10,11 @@ In addition you do not have to generate the whole budget you can generate entrie
 
 To use the Budget Generator you:
 
-* [Select/Create a Budget](https://bitbucket.org/mikerb/moneydance-2019/wiki/budget)
-* [Enter budget values for expense and income categories](https://bitbucket.org/mikerb/moneydance-2019/wiki/values)
-* [Add new  categories](https://bitbucket.org/mikerb/moneydance-2019/wiki/add)
-* [Generate and save new budget entries](https://bitbucket.org/mikerb/moneydance-2019/wiki/generate)
-* [Calculate budgets for up to three years with appropriate increase due to Retail Price Index](https://bitbucket.org/mikerb/moneydance-2019/wiki/rpi)
+* [Select/Create a Budget](https://github.com/mrbray99/moneydanceproduction/wiki/budget)
+* [Enter budget values for expense and income categories](https://github.com/mrbray99/moneydanceproduction/wiki/values)
+* [Add new  categories](https://github.com/mrbray99/moneydanceproduction/wiki/add)
+* [Generate and save new budget entries](https://github.com/mrbray99/moneydanceproduction/wiki/generate)
+* [Calculate budgets for up to three years with appropriate increase due to Retail Price Index](https://github.com/mrbray99/moneydanceproduction/wiki/rpi)
 
 The Generator saves the parameters in a file in the folder of the current Moneydance file with a name of the Internal Key for the budget plus an extension of .BPIC for income categories and .BPEX for expense categories.  These files are created when you open the Generator for the first time for the particular budget and reloaded each time you open the Generator.
 
@@ -28,10 +28,10 @@ Budget Generator allows you to enter a different 'Pattern' for each Category.  E
 1. An amount - this is the amount of the actual expense/income
 2. A 'period' - this is the length of time between each payment/receipt. This does not have to match the period type on the budget.
 3. A start date - the date of the first payment/receipt
-4. A Retail Price Index entry - see [RPI](https://bitbucket.org/mikerb/moneydance-2019/wiki/rpi)
+4. A Retail Price Index entry - see [RPI](https://github.com/mrbray99/moneydanceproduction/wiki/rpi)
 
 The Generator will generate budget entries for each pattern matching the entries with the Period Type of the chosen budget.
 
 # Start
 
-First select the budget [select](https://bitbucket.org/mikerb/moneydance-2019/wiki/budget)
+First select the budget [select](https://github.com/mrbray99/moneydanceproduction/wiki/budget)

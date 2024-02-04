@@ -4,7 +4,7 @@ Introduction
 
 This Wiki has been created to pass on information, code and opinions.  I hope you find it useful.
 
-Moneydance 2019 is the new version of the popular finance package.  For previous versions please refer to the Wiki for [Moneydance 2015](https://bitbucket.org/mikerb/moneydance-2019/wiki). The operation of 2019 is not dissimilar to 2015/7, however there are a number of changes which not only improve the user interface but also the installation on Windows and interoperability via python.  
+Moneydance 2019 is the new version of the popular finance package.  For previous versions please refer to the Wiki for [Moneydance 2015](https://github.com/mrbray99/moneydanceproduction/wiki). The operation of 2019 is not dissimilar to 2015/7, however there are a number of changes which not only improve the user interface but also the installation on Windows and interoperability via python.  
 
 If you are upgrading on Windows you might want to read [this](Windows Installation).
 
@@ -13,7 +13,7 @@ The file structure of 2019 is the same as 2017, however, there have been some ch
 The Wiki/site is split into a number of different areas:
 
 1. Information about the Moneydance Personal Finance package (see [Moneydance](Moneydance Information))
-2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions))
+2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://github.com/mrbray99/moneydanceproduction/wiki/Extensions))
 
 ### Update History ###
 Build 3037 25/05/2021 - NOT Verified by TIK

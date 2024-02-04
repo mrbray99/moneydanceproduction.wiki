@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen)>[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)>Generate
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Generate
 
 # Generating your Budget Entries
 
@@ -45,4 +45,4 @@ Each year has to be processed separately.
 **Note** Income amounts are shown positive but will be stored as negative amounts as per the Moneydance Budget interface.
 
 
-[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/rpi)
+[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)-[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/rpi)

@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Quote Loader](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader)>[Run Options](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote%20Loader%20Run%20Options)>Autorun Processing
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader)>[Run Options](https://github.com/mrbray99/moneydanceproduction/wiki/Quote%20Loader%20Run%20Options)>Autorun Processing
 
 # How does Autorun Work? #
 
@@ -24,4 +24,4 @@ If you open Quote Loader and change the Auto Run parameters Quote Loader will st
 
 **Note: Clicking on this button might cause an Auto run to execute immediately.  You will receive a message saying.'Quote Loader is trying to run an Automatic update.  Do you wish to close this window to allow it to run'**
 
-[Back](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote%20Loader%20Run%20Options)
+[Back](https://github.com/mrbray99/moneydanceproduction/wiki/Quote%20Loader%20Run%20Options)

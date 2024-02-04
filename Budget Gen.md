@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>Budget Generator
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>Budget Generator
 
 # Welcome
 
@@ -21,4 +21,4 @@ It can have any number of parameter files, each with a different set of categori
 
 ## Use
 
-This wiki has an overview of how to use this extension. Start with the [introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)
+This wiki has an overview of how to use this extension. Start with the [introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)

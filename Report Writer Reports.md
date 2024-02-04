@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Report Writer](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer)>Report Writer Report Definitions
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)>Report Writer Report Definitions
 
 Report Definitions bring everything together.  You select the Data Selection Group to specify which records will be output in this report, the Data Filter Parameters to specify which of the chosen records will be output, and the type of output.
 
@@ -41,8 +41,8 @@ Lastly, to actually run the report select the entry on the main screen and click
 
 Please refer to the following pages for more information about Report Writer:
 
-* **[Report Writer](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer)**
-* **[Report Templates](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Templates)**
-* **[Data Filters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Filters)**
-* **[Data Filter Parameters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Filter%20Parameters)**
-* **[Data Selection Groups](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Selection%20Groups)**
+* **[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)**
+* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Templates)**
+* **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filters)**
+* **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20Parameters)**
+* **[Data Selection Groups](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Selection%20Groups)**

@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen)>[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)>Enter Values
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Enter Values
 
 # Entering the values
 
@@ -8,8 +8,8 @@ This is the main screen for entering the expense or income patterns.  When you e
 
 It has three parts:
 
-1. The Budget Header - see [Header](https://bitbucket.org/mikerb/moneydance-2019/wiki/header)
-2. The expense/income items - see [Enter Items](https://bitbucket.org/mikerb/moneydance-2019/wiki/items)
-3. The control buttons - see [Buttons](https://bitbucket.org/mikerb/moneydance-2019/wiki/buttons)
+1. The Budget Header - see [Header](https://github.com/mrbray99/moneydanceproduction/wiki/header)
+2. The expense/income items - see [Enter Items](https://github.com/mrbray99/moneydanceproduction/wiki/items)
+3. The control buttons - see [Buttons](https://github.com/mrbray99/moneydanceproduction/wiki/buttons)
 
-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/budget)-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/header)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/budget)-[Next](https://github.com/mrbray99/moneydanceproduction/wiki/header)

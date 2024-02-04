@@ -26,5 +26,5 @@ The extension is provided in a normal Moneydance extension file (.mxt)
 
 ## Use
 
-This wiki has an overview of how to use this extension. Start with the [introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)
+This wiki has an overview of how to use this extension. Start with the [introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)
 

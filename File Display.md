@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>File Display
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>File Display
 
 # Welcome
 
@@ -12,10 +12,10 @@ This extension displays the contents of the current Moneydance file.  It allows 
 
 The extension is provided in a normal Moneydance extension file (.mxt)
 
-* Download the filedisplay.mxt file from the \dist folder in this repository by clicking  [here](https://bitbucket.org/mikerb/moneydance-2019/downloads)
+* Download the filedisplay.mxt file from the \dist folder in this repository by clicking  [here](https://github.com/mrbray99/moneydanceproduction/downloads)
 * Use the Moneydance Extension->Manage Extensions->Add From File to add the extension
 
 ## Use
 
-This wiki has an overview of how to use this extension. Start with the [introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/FDIntro)
+This wiki has an overview of how to use this extension. Start with the [introduction](https://github.com/mrbray99/moneydanceproduction/wiki/FDIntro)
 

@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen)>[Introduction](https://bitbucket.org/mikerb/moneydance-2019/wiki/Introduction)>RPI
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>RPI
 
 # Retail Price Index (RPI) 
 
@@ -28,4 +28,4 @@ Year 2 budget = 6000 *(100+2-2)/100 = £6000
 
 When the individual budget items are generated the RPI is used in the same way.
 
-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/buttons)-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/generate)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/buttons)-[Next](https://github.com/mrbray99/moneydanceproduction/wiki/generate)

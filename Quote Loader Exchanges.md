@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Quote Loader](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader)>List of Exchanges
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader)>List of Exchanges
 
 The available exchanges are:
 
@@ -100,4 +100,4 @@ The available exchanges are:
 |Warsaw|Warsaw Stock Exchange||:WSE|||
 |XETRA|XETRA||:GER||.DE|
 
-[Back](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Price Options)
+[Back](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Price Options)

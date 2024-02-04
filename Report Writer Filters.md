@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Report Writer](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer)>Report Writer Filters
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)>Report Writer Filters
 
 # Filters #
 
@@ -15,7 +15,7 @@ The user can create a set of filters that determine which data is extracted.  Th
 * Securities
 * Investment transfer types
 
-A 'From date' and 'To date' must be entered though none of the other filters need to be entered.  If not entered all records will be extracted within the date range entered.  **Note:** not all records have dates and therefore the date filter will not apply. See  ** [Selecting Records](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Filter%20by%20Record) ** to see which filters apply to which records.
+A 'From date' and 'To date' must be entered though none of the other filters need to be entered.  If not entered all records will be extracted within the date range entered.  **Note:** not all records have dates and therefore the date filter will not apply. See  ** [Selecting Records](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20by%20Record) ** to see which filters apply to which records.
 
 If filters are entered each record to be extracted will be tested against each filter and if valid the record is extracted.  If any of the filters are invalid then the record is not extracted.
 
@@ -120,12 +120,12 @@ Report Writer will output 1 record for each Investment transaction.  It will con
 
 ### Specifying Filters ###
 
-Filters are specified in 'Data Filter Parameters'. More details can be found ** [here](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report Writer Filter Parameters) **
+Filters are specified in 'Data Filter Parameters'. More details can be found ** [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report Writer Filter Parameters) **
 
 Please refer to the following pages for more information about Report Writer:
 
-* **[Report Writer](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer)**
-* **[Report Templates](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Templates)**
-* **[Data Filter Parameters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Filter%20Parameters)**
-* **[Data Selection Groups](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Selection%20Groups)**
-* **[Reports](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Reports)**
+* **[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)**
+* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Templates)**
+* **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20Parameters)**
+* **[Data Selection Groups](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Selection%20Groups)**
+* **[Reports](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Reports)**

@@ -1,10 +1,10 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Quote Loader](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader)>Run Options
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader)>Run Options
 
 The Quote Loader can run in Manual Mode or Automatic Mode.
 
 In Manual Mode the user controls when the prices are obtained by clicking on the Get Exchange Rates or Get Prices buttons.
 
-In Automatic Mode the program is run on specified dates.  Each time MoneyDance is opened the program will check to see if a run is required.  If the Next Run Date is less than or equal to today's date and the last run date is less than today the program will be run.  It will go through your securities and/or currencies and obtain prices using the saved parameters.  Please note that if you have not set up and saved the parameters this will not do anything. If you wish to understand the way Quote Loader handles these parameters please read [This](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Autorun).
+In Automatic Mode the program is run on specified dates.  Each time MoneyDance is opened the program will check to see if a run is required.  If the Next Run Date is less than or equal to today's date and the last run date is less than today the program will be run.  It will go through your securities and/or currencies and obtain prices using the saved parameters.  Please note that if you have not set up and saved the parameters this will not do anything. If you wish to understand the way Quote Loader handles these parameters please read [This](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Autorun).
 
 To control the run type use the options at the top of the screen, which look like this:
 
@@ -97,6 +97,6 @@ The last date the auto run occurred is shown in field (4).  If you find that the
 
 Field (5) shows the next expected run date. 
 
-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Selection Criteria)
+[Next](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Selection Criteria)
 
 **NOTE: If you change any of the run options click on the Reset Auto Run button (11).**  This will reset the auto run capability to match the new parameters. **NOTE: If your changes cause Quote Loader to run straight away you will receive a message asking if you wish to close Quote Loader to allow the auto run to proceed.  If you answer no Quote Loader will wait until the next scheduled time.**

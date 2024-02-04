@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Budget Gen)>[Introduction](https://bitbucket.org/mikerbmoneydance-2019/wiki/Introduction)>[Enter Values](https://bitbucket.org/mikerb/moneydance-2019/wiki/values)>Budget Header
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://bitbucket.org/mikerbmoneydance-2019/wiki/Introduction)>[Enter Values](https://github.com/mrbray99/moneydanceproduction/wiki/values)>Budget Header
 
 # Enter Values - Budget Header
 
@@ -23,9 +23,9 @@ The header part of the Enter Values window allows you to define the overall budg
 
 4 End Date - the end of the first year.  Year 2 starts on the next day
 
-5 Years - the number of years to show.  It can be 1,2 or 3.  By setting this to 2 or 3 extra columns are displayed (see RPI calculations [RPI](https://bitbucket.org/mikerb/moneydance-2019/wiki/rpi).
+5 Years - the number of years to show.  It can be 1,2 or 3.  By setting this to 2 or 3 extra columns are displayed (see RPI calculations [RPI](https://github.com/mrbray99/moneydanceproduction/wiki/rpi).
 
-6 RPI - the Retail Price Index percentage to be used in calculating Year 2 and Year 3 amounts (see RPI calculations [RPI](https://bitbucket.org/mikerb/moneydance-2019/wiki/rpi).
+6 RPI - the Retail Price Index percentage to be used in calculating Year 2 and Year 3 amounts (see RPI calculations [RPI](https://github.com/mrbray99/moneydanceproduction/wiki/rpi).
 
 
-[Prev](https://bitbucket.org/mikerb/moneydance-2019/wiki/values)-[Next](https://bitbucket.org/mikerb/moneydance-2019/wiki/items)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/values)-[Next](https://github.com/mrbray99/moneydanceproduction/wiki/items)

@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/mikerb/moneydance-2019/wiki/Home)>[Extensions](https://bitbucket.org/mikerb/moneydance-2019/wiki/Extensions)>[Report Writer](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer)>Report Writer Selection Groups
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)>Report Writer Selection Groups
 
 Data Selection Groups determine which records will be output in a Report.You can also determine which fields within the group are output.
 
@@ -22,7 +22,7 @@ If you wish to limit the fields output click on the Fields button (3) next to th
 
 ![rwdsgfldlabel.jpg](https://bitbucket.org/repo/9p4r4rA/images/1836491314-rwdsgfldlabel.jpg)
 
-The names of the fields (7) should correspond to the various field names used within Moneydance. A complete list of fields is available [here](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report Writer Fields).
+The names of the fields (7) should correspond to the various field names used within Moneydance. A complete list of fields is available [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report Writer Fields).
 
 To select a field click on the checkbox (8). If you wish to select all fields click on (9).
 
@@ -34,8 +34,8 @@ Check Box (4) indicates if the Account records should include the security recor
 
 Please refer to the following pages for more information about Report Writer:
 
-* **[Report Writer](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer)**
-* **[Report Templates](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Templates)**
-* **[Data Filters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Filters)**
-* **[Data Filter Parameters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Filter%20Parameters)**
-* **[Reports](https://bitbucket.org/mikerb/moneydance-2019/wiki/Report%20Writer%20Reports)**
+* **[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)**
+* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Templates)**
+* **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filters)**
+* **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20Parameters)**
+* **[Reports](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Reports)**
