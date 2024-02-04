@@ -4,11 +4,11 @@
 
 ## Required Software
 
-You will need a Java Development Kit.  Moneydance 2015 comes with the Java 1.8 runtime and Moneydance 2019 comes with Java 11. 
+You will need a Java Development Kit.  Moneydance 2015 comes with the Java 1.8 runtime and Moneydance 2019 comes with Java 11. TIK updates the version of Java being used with each build, for example build 5064 (Moneydance 2023) comes with the Eclipse Adoptium version 21.  If you are developing extensions make sure you match your environment with the version of Moneydance and Java you are using.
 
 You will need something to run your build file such as ANT.
 
-Any IDE will work, though one built for Java will help, for example Eclipse.
+Any IDE will work, though one built for Java will help, for example Eclipse or JetBrains IDEA.
 
 ## Compiling Your Extension
 
