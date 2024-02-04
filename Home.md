@@ -4,11 +4,7 @@ Introduction
 
 This Wiki has been created to pass on information, code and opinions.  I hope you find it useful.
 
-Moneydance 2019 is the new version of the popular finance package.  For previous versions please refer to the Wiki for [Moneydance 2015](https://github.com/mrbray99/moneydanceproduction/wiki). The operation of 2019 is not dissimilar to 2015/7, however there are a number of changes which not only improve the user interface but also the installation on Windows and interoperability via python.  
-
-If you are upgrading on Windows you might want to read [this](Windows Installation).
-
-The file structure of 2019 is the same as 2017, however, there have been some changes in the way currency and security prices are stored.  Once you have opened a file in 2019 it is inadvisable to open it in 2017.
+The Infinite Kind developer, Sean Reilly, makes changes to Moneydance on a regular basis, adding and altering features. He also sometimes depreciates some of existing APIs.  This can introduce errors into my code which means existing extensions will not work with newer builds until I release a new version of the extension.  It is possible that changes I make will stop an extension working with older builds of Moneydance.  This is yet to happen but be warned it could.
 
 The Wiki/site is split into a number of different areas:
 
