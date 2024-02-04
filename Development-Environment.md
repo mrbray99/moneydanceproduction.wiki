@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>[Development](Development)>Development Environment
+[Home](Home)>[Moneydance](Moneydance-Information)>[Development](Development)>Development Environment
 
 # Development Environment
 
