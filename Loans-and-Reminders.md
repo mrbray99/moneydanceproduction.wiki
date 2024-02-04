@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>[Backgound](Background)>Loans and Reminders
+[Home](Home)>[Moneydance](Moneydance-Information)>[Backgound](Background)>Loans and Reminders
 # Background Information about Loans
 
 When you create a loan account Moneydance will ask you for information about the loan from which it will calculate the payment schedule.  It is up to you to manage the payment schedule, Moneydance will only calculate the amount of the net payment.  You do this via a Reminder.
@@ -16,4 +16,4 @@ The payment schedule you set up needs to match the Payments per Year parameter. 
 
 If You do not match the reminders to the payment schedule the loan will not mature on the correct date.
 
-[Prev](Budget Information)
+[Prev](Budget-Information)
