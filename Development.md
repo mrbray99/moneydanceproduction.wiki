@@ -21,7 +21,7 @@ What is missing is any documentation on what sequence to call methods when updat
 
 The following sections are provided:
 
-* [Development Environment](Development Environment)
+* [Development Environment](Development-Environment)
 * [Debugging](Debugging)
 * [Extension Structure](Structure)
 * [Specifics](Specifics)
