@@ -5,7 +5,7 @@ There is a reasonable user manual available for Moneydance [(download page)](htt
 
 The following topics are available:
 
-* [Accounts](Accounts Information)
-* [Transactions](Transaction Information)
-* [Budgets](Budget Information)
-* [Loans and Reminders](Loans and Reminders)
+* [Accounts](Accounts-Information)
+* [Transactions](Transaction-Information)
+* [Budgets](Budget-Information)
+* [Loans and Reminders](Loans-and-Reminders)
