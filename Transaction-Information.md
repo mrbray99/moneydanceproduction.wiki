@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>[Backgound](Background)>Transactions
+[Home](Home)>[Moneydance](Moneydance-Information)>[Backgound](Background)>Transactions
 # Background Information about Transactions
 
 Moneydance is a double entry book keeping system where activity is stored in Transactions.  When you enter an activity (transaction) Moneydance actually creates two or more transactions.  In its basic form there are two transactions one for the **Debit** account and one for the **Credit** account.  In Moneydance the **Categories** are in fact accounts so Transaction 1 identifies the **Account** that is to be affected by the activity and Transaction 2 identifies the **Category**, i.e. type of transaction that is affected by the activity.
@@ -29,6 +29,6 @@ The Account transaction register shows all of Transaction 1 against the account.
 
 A report on income and expediture will show all of Transaction 2 and 3 against the relevant categories.
 
-If you use my [File Display](https://github.com/mrbray99/moneydanceproduction/wiki/File%20Display) extension you will see the data
+If you use my [File Display](https://github.com/mrbray99/moneydanceproduction/wiki/File-Display) extension you will see the data
 
-[Prev](Accounts Information) - [Next](Budget Information)
+[Prev](Accounts-Information) - [Next](Budget-Information)
