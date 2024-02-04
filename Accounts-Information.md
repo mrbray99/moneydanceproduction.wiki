@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>[Backgound](Background)>Accounts
+[Home](Home)>[Moneydance](Moneydance-Information)>[Backgound](Background)>Accounts
 # Background Information about Accounts
 
 Moneydance has two basic data stores: Accounts and Transactions.  Transactions store activity against Accounts.
