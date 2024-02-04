@@ -10,7 +10,7 @@ Please use as you see fit.  The best way to determine how things work is to try 
 The following information is available:
 
  * [Background Information](Background)
- * [The Data Model](Moneydance Object Model)
- * [How to traverse the data](Traversing Data)
+ * [The Data Model](Moneydance-Object-Model)
+ * [How to traverse the data](Traversing-Data)
  * [The Objects](Objects)
  * [Developing Extensions](Development)
