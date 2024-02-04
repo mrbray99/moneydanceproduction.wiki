@@ -8,7 +8,7 @@ The Infinite Kind developer, Sean Reilly, makes changes to Moneydance on a regul
 
 The Wiki/site is split into a number of different areas:
 
-1. Information about the Moneydance Personal Finance package (see [Moneydance](Moneydance Information))
+1. Information about the Moneydance Personal Finance package (see [Moneydance](Moneydance-Information))
 2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://github.com/mrbray99/moneydanceproduction/wiki/Extensions))
 
 ### Update History ###
