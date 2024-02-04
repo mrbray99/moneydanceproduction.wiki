@@ -26,4 +26,4 @@ The same structure is used for categories.  In fact all categories are actually 
 
 **Note:** If you are moving from another product to Moneydance and are using .QIF files to input your data you will get an INCOME category for each account using the Account name plus X, eg. **Mikes CurrentX**.  Transactions do not seem to be stored against these categories.  They are never used and can be deleted
 
-[Next](Transaction Information)
+[Next](Transaction-Information)
