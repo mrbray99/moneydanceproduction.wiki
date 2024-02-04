@@ -11,7 +11,7 @@ The information presented here is relevant for Moneydance 2019 only.  If you are
 
 The extensions available are:
 
-1. A [Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget%20.Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance. Latest build 3009.
+1. A [Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance. Latest build 3009.
 
 2. [File Display](https://github.com/mrbray99/moneydanceproduction/wiki/File%20.Display) - if you are developing extensions for Moneydance and you wish to understand the contents of your file, this extension displays the contents of the current file. Latest Build 3036.
 
