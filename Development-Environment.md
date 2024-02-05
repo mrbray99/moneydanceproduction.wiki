@@ -39,7 +39,7 @@ ant genkeys
 ```
 It will ask for a pass phrase and then generate the keys.  
 
-Everytime you compile your extension you will need to enter the pass phrase.  This has the disadvantage that you can not use Eclipse to compile the code.  You will need to run this from a command line interface.
+Every time you compile your extension you will need to enter the pass phrase.  This has the disadvantage that you can not use Eclipse to compile the code.  You will need to run this from a command line interface.
 
 1. Set up a short cut from your desktop that starts a Command Line on the src directory for your extensions
 2. run
@@ -128,5 +128,11 @@ Using Eclipse you have a number of features available to you.
 1. Eclipse will compile as you go flagging errors and warnings.  This can aid you creating clean code
 2. You can debug your extension at the source code level (see [Debugging](Debugging))
 3. You can interface it with GIT and bitbucket to provide version control
+
+For Moneydance extensions you need to compile with ANT so the signature is added to the .mxt file.  Even though Eclipse will compile as you go it does not add the signature and thus Moneydance will complain when it tries to load a unsigned .mxt file.  Just before you are ready to test run the ANT build file.
+
+## Use with Jetbrain's IDEA
+
+IDEA development environment has the same features as Eclipse plus a good interface to ANT. Add the ANT plugin to your environment (use File/Setttings/Plugins or Ctrl+shft+s) and then add your build.xml to the plugin.
 
 [Back to Development](Development)
