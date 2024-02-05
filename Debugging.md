@@ -22,6 +22,8 @@ Running your extension in debug mode will start Moneydance and will stop at the 
 
 ## Source Level Debugging with IDEA
 
+To debug your extension with IDEA you need to create a 'Run Configuration'
+
 
 ## error.log
 
