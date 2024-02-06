@@ -5,10 +5,10 @@
 Here are some pointers to help you with Extension Development.  They are not  in any specific order.  I will add to it in response to questions or particularly difficult things I discover.
 ## Contents
 
-* [Behaviour](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#markdown-header-behaviour)
-* [Closing and Events](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#markdown-header-closing-and-events)
-* [Lists](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#markdown-header-lists)
-* [SyncRecord](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#markdown-header-syncrecord)
+* [Behaviour](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#behaviour)
+* [Closing and Events](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#closing-and-events)
+* [Lists](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#lists)
+* [SyncRecord](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#syncrecord)
 
 ##  Behaviour
 
