@@ -209,6 +209,6 @@ To debug your extension create a Run Configuration.
 ```
 5. Set the Working directory to you project directory
 6. Add an 'Include' entry in the Modify Classpath that points at your Moneydance installation moneydance.jar (e.g. C:\Program Files\Moneydance\lib\moneydance.jar)
-7. Set breakpoints as normal and use the Debug
+7. Set breakpoints as normal and use the Debug icon at top of screen or menu Run/Debug.
 
 [Back to Development](Development)
