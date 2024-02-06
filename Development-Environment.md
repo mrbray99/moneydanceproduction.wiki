@@ -157,7 +157,9 @@ You should be able to Build your project.
 
 Using the extadmin.jar file to sign your extension means you will have to enter the pass phrase each time.  To automate this you can use the Signmxt.jar found at [Download Directory](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads). Download this jar and place it in your classpath.  Change your build.xml file from:
 
-`   <java newenvironment="true" 
+`
+#!xml
+   <java newenvironment="true" 
       classpathref="classpath"
       classname="com.moneydance.admin.KeyAdmin">
       <arg value="signextjar"/>
@@ -168,7 +170,9 @@ Using the extadmin.jar file to sign your extension means you will have to enter 
     </java>`
 to:
 
-`   <java newenvironment="true"
+`
+#!xml
+   <java newenvironment="true"
 	      classpathref="classpath"
 	      classname="SignMxt" fork="yes">
 	      <arg value="signextjar"/>
