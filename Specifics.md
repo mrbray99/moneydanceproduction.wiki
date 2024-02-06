@@ -10,7 +10,7 @@ Here are some pointers to help you with Extension Development.  They are not  in
 * [Lists](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#markdown-header-lists)
 * [SyncRecord](https://github.com/mrbray99/moneydanceproduction/wiki/Specifics#markdown-header-syncrecord)
 
-## Behaviour
+##  Behaviour
 
 Moneydance is writen in Java and as such is an event driven application.  When actions are performed the process is carried out and then one or more events are triggered (fired) to inform other parts of the application that something has changed.  Extensions are no different.  The user can start an extension and then in the middle of using it go to someother part of MD, make some changes and return to the extension.  Those changes could effect your extension but you will not know it unless you listen for events.
 
