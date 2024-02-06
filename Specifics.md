@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>[Development](Development)>Specifics
+[Home](Home)>[Moneydance](Moneydance-Information)>[Development](Development)>Specifics
 
 # Specifics
 
