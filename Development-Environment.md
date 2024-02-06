@@ -157,7 +157,7 @@ You should be able to Build your project.
 
 Using the extadmin.jar file to sign your extension means you will have to enter the pass phrase each time.  To automate this you can use the Signmxt.jar found at [Download Directory](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads). Download this jar and place it in your classpath.  Change your build.xml file from:
 
-`
+```
 #!xml
    <java newenvironment="true" 
       classpathref="classpath"
@@ -167,10 +167,11 @@ Using the extadmin.jar file to sign your extension means you will have to enter 
       <arg value="${privkeyid}"/>
       <arg value="myextension"/>
       <arg line="${dist}/myextension.mxt"/>
-    </java>`
+    </java>
+```
 to:
 
-`
+```
 #!xml
    <java newenvironment="true"
 	      classpathref="classpath"
@@ -180,7 +181,8 @@ to:
 	      <arg value="${privkeyid}"/>
 	      <arg value="myextension"/>
 	      <arg line="${dist}/myextension.mxt"/>
-	    </java>`
+	    </java>
+```
 
 Create a file called sign_pw.txt with your pass phrase in it and place it in your source directory.  
 
@@ -196,7 +198,9 @@ To debug your extension create a Run Configuration.
    a.Modify CLasspath
    b.Add VM Options
 4. Set the VM Options to:
-`-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx2048m`
+```
+-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx2048m
+```
 5. Set the Working directory to you project directory
 6. Add an 'Include' entry in the Modify Classpath that points at your Moneydance installation moneydance.jar (e.g. C:\Program Files\Moneydance\lib\moneydance.jar)
 7. Set breakpoints as normal and use the
