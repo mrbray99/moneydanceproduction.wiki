@@ -12,6 +12,100 @@ The Wiki/site is split into a number of different areas:
 2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://github.com/mrbray99/moneydanceproduction/wiki/Extensions))
 
 ### Update History ###
+Build 3205 - 21/11/2023 - verified by TIK
+
+* Report Writer - changes required to support MD Build 5007 onwards
+
+Build 3204 -29/10/2023 - verified by TIK
+
+* Quote Loader - minor bug fixes
+
+Build 3203 -19/9/2023 - verified by TIK
+
+* Quote Loader - added runstandalone run time parameter
+
+Build 3202 -30/3/2023 - verified by TIK
+
+* Quote Loader - minor bug fixes
+
+Build 3201 -18/3/2023 - verified by TIK
+
+* Quote Loader - minor bug fixes
+
+Build 3200 -5/3/2023 - not verified by TIK
+
+* Quote Loader - major rewrite to expand screen space, add alternate tickers and remove redundant code
+
+Build 3058 - 6/1/2022 - verified by TIK
+
+* Quote Loader - fix for history
+
+Build 3057 - 4/1/2023 - verified by TIK, 
+
+* Quote Loader - fix for currencies, rewrite of quote generation, adding of new source (Yahoo+TD)
+
+Build 3053 - 24/12/2022 -verified by TIK
+
+* Quote Loader - changed to use the new Yahoo web page layout
+
+Build 3048 - 15/06/2022 -verified by TIK
+
+* Quote Loader - changed date handling on ft.com quotes due to changes in Java 17
+
+Build 3047 - May 2022 - verified by TIK
+
+* Quote Loader - changed the timeouts to accommodate large number of securities
+
+Build 3046 28/02/2022 - not verified by TIK
+
+* Report Writer - changed max field length to 1024
+
+Build 3046 18/02/2022 - Verified by TIK
+
+* Quote Loader - corrected bug with entering currency price manually when num dec places set to 8.
+               - added feature to open price history screen with double click of ticker
+
+Build 3045 09/01/2022 - Verified by TIK
+
+* Quote Loader - allow updating of High and Low prices independent of Volumes. 
+               - Correct loading of history prices when pseudo currency used
+
+Build 3042 29/08/2021 - Verified by TIK
+
+* Quote Loader - added capability to have duplicate tickers
+
+Build 3041 17/08/2021 - Verified by TIK
+
+* File Display - changed icons used on tree display to overcome issues introduced in MD build 3090
+* Quote Loader - corrected handling of blank history line in Yahoo HD
+               - removed 'Are you sure' message when closing extension
+               - added flag to allow user to override current price with latest trade price. If not selected 
+                 the current price is not updated unless the Trade Date is newer than the current price date.
+
+Build 3040 21/07/2021 - Verified by TIK except QIF Loader
+
+* File Display - added time to dates, sorted entries
+* Quote Loader - corrected issues with moving data from Windows to Mac
+               - corrected alignment on % chg
+
+Build 3039 01/07/2021 - Verified by TIK except QIF loader
+
+* File Display - display long date parameters as date
+* Quote Loader - right aligned numerical fields
+               - corrected bug in updating current price
+               - corrected % chg field to use no decimal places.
+
+Build 3038 05/06/2021 - Verified by TIK except QIF Loader
+
+* Quote Loader - corrected issues with export files
+
+Build 3037 25/05/2021 - NOT Verified by TIK
+
+* Quote Loader - added % changed column to new price, bug fixes
+
+Build 3036 02/05/2021- Verified by TIK except QIF Loader
+
+* Quote Loader - corrected issue with volume in csv export file. Introduced in build 3033.
 Build 3037 25/05/2021 - NOT Verified by TIK
 
 * Quote Loader - added % changed column to new price, bug fixes
