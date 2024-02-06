@@ -1,4 +1,4 @@
-[Home](Home)>[Moneydance](Moneydance Information)>Development
+[Home](Home)>[Moneydance](Moneydance-Information)>Development
 
 # Developing Extensions for Moneydance
 
