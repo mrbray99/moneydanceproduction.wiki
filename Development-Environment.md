@@ -6,6 +6,8 @@
 
 You will need a Java Development Kit.  Moneydance 2015 comes with the Java 1.8 runtime and Moneydance 2019 comes with Java 11. TIK updates the version of Java being used with each build, for example build 5064 (Moneydance 2023) comes with the Eclipse Adoptium version 21.  If you are developing extensions make sure you match your environment with the version of Moneydance and Java you are using.
 
+**Note:** You can not use the JRE provided with Moneydance, you need to install the equivalent JDK.
+
 You will need something to run your build file such as ANT.
 
 Any IDE will work, though one built for Java will help, for example Eclipse or JetBrains IDEA.
@@ -133,6 +135,65 @@ For Moneydance extensions you need to compile with ANT so the signature is added
 
 ## Use with Jetbrain's IDEA
 
-IDEA development environment has the same features as Eclipse plus a good interface to ANT. Add the ANT plugin to your environment (use File/Setttings/Plugins or Ctrl+shft+s) and then add your build.xml to the plugin.
+IDEA development environment has the same features as Eclipse plus a good interface to ANT. Add the ANT plugin to your environment (use File/Settings/Plugins) and then add your build.xml to the plugin.
 
+You can use the same directory structure as Eclipse though IDEA will use a different directory for the compiled classes for its internal compiling.
+
+### Project Structure
+
+Once you have created your project you will need to update the Project Structure (File/Project Structure).  
+
+1. Select Project and select the SDK to match the one supplied with Moneydance.
+2. Set the language to SDK Default
+3. Select Libraries and make 2 entries:
+    a. Create a library that points to the .jars required by your extension that are not supplied by Moneydance or the JDK
+    b. Create a library that points at the lib directory of the installation of Moneydance (e.g. c:\Program Files\Moneydance\lib)
+4. Select Modules and add a 'Sources' entry that points at the source directory 
+5. There should be an entry under Dependencies for each library. Make sure they are selected
+
+You should be able to Build your project.
+
+### Signing the .mxt
+
+Using the extadmin.jar file to sign your extension means you will have to enter the pass phrase each time.  To automate this you can use the Signmxt.jar found at [Download Directory](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads). Download this jar and place it in your classpath.  Change your build.xml file from:
+
+`   <java newenvironment="true" 
+      classpathref="classpath"
+      classname="com.moneydance.admin.KeyAdmin">
+      <arg value="signextjar"/>
+      <arg value="${privkeyfile}"/>
+      <arg value="${privkeyid}"/>
+      <arg value="myextension"/>
+      <arg line="${dist}/myextension.mxt"/>
+    </java>`
+to:
+
+`   <java newenvironment="true"
+	      classpathref="classpath"
+	      classname="SignMxt" fork="yes">
+	      <arg value="signextjar"/>
+	      <arg value="${privkeyfile}"/>
+	      <arg value="${privkeyid}"/>
+	      <arg value="myextension"/>
+	      <arg line="${dist}/myextension.mxt"/>
+	    </java>`
+
+Create a file called sign_pw.txt with your pass phrase in it and place it in your source directory.  
+
+When IDEA runs the ant build it will automatically sign your extension.
+
+### Debugging using IDEA
+
+To debug your extension create a Run Configuration.
+
+1. Add a new configuration with a type of 'Application'
+2. Select the appropriate SDK
+3. Click on 'Modify Options' and make sure that the following options are selected:
+   a.Modify CLasspath
+   b.Add VM Options
+4. Set the VM Options to:
+`-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx2048m`
+5. Set the Working directory to you project directory
+6. Add an 'Include' entry in the Modify Classpath that points at your Moneydance installation moneydance.jar (e.g. C:\Program Files\Moneydance\lib\moneydance.jar)
+7. Set breakpoints as normal and use the
 [Back to Development](Development)
