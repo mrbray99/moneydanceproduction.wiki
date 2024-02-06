@@ -146,7 +146,9 @@ Once you have created your project you will need to update the Project Structure
 1. Select Project and select the SDK to match the one supplied with Moneydance.
 2. Set the language to SDK Default
 3. Select Libraries and make 2 entries:
+
     a. Create a library that points to the .jars required by your extension that are not supplied by Moneydance or the JDK
+
     b. Create a library that points at the lib directory of the installation of Moneydance (e.g. c:\Program Files\Moneydance\lib)
 4. Select Modules and add a 'Sources' entry that points at the source directory 
 5. There should be an entry under Dependencies for each library. Make sure they are selected
@@ -204,4 +206,5 @@ To debug your extension create a Run Configuration.
 5. Set the Working directory to you project directory
 6. Add an 'Include' entry in the Modify Classpath that points at your Moneydance installation moneydance.jar (e.g. C:\Program Files\Moneydance\lib\moneydance.jar)
 7. Set breakpoints as normal and use the
+
 [Back to Development](Development)
