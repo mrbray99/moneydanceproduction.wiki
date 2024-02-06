@@ -190,25 +190,6 @@ Create a file called sign_pw.txt with your pass phrase in it and place it in you
 
 When IDEA runs the ant build it will automatically sign your extension.
 
-### Debugging using IDEA
 
-To debug your extension create a Run Configuration.
-
-1. Add a new configuration with a type of 'Application'
-2. Select the appropriate SDK
-3. Click on 'Modify Options' and make sure that the following options are selected:
-
-   a.Modify CLasspath
-
-   b.Add VM Options
-
-   c. Open run/debug tool window when started
-4. Set the VM Options to:
-```
--Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx2048m
-```
-5. Set the Working directory to you project directory
-6. Add an 'Include' entry in the Modify Classpath that points at your Moneydance installation moneydance.jar (e.g. C:\Program Files\Moneydance\lib\moneydance.jar)
-7. Set breakpoints as normal and use the Debug icon at top of screen or menu Run/Debug.
 
 [Back to Development](Development)
