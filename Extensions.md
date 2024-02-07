@@ -49,7 +49,7 @@ The Quote Loader extension is now available from The Infinite Kind via the 'Mana
 
 To install any extension please do the following:
 
-1. Download the chosen extension from the  ([Downloads folder](https://github.com/mrbray99/moneydanceproduction/downloads/)). **Note:** There are some old versions of Quote Loader in this directory, the current one is 'securityquoteload.mxt'. If you wish to install an earlier version download it and change the name to 'securityquoteload.mxt'.
+1. Download the chosen extension from the  ([Downloads folder](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads/)). 
 2. Start Moneydance
 3. Select Extensions/Manage Extensions from the menu
 4. Click on Add From File
