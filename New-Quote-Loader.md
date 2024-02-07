@@ -24,7 +24,7 @@ Quote Loader is designed to be used in two modes:
 * Manual Mode - you set up the parameters as required and execute the 'Get Prices' action
 * Automatic Mode - Quote Loader gets loaded when Moneydance is opened. It works out whether or not a run should be made (based on your Parameters) and if so executes the run.  You can not open Quote Loader whilst an Automatic run is executing.
 
-See [Automatic Running](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote-Loader-Automatic-Running) and [Parameters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote-Loader-Parameters).
+See [Automatic Running](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Automatic-Running) and [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters).
 
 ## Exchange Tickers
 
@@ -34,7 +34,7 @@ Moneydance is designed to only have one Security record per ticker, you then add
 
 In very rare cases you may need to have more than one record for a security.  This is not the norm but may be necessary.  In this case you should set the ticker on the second security record to the ticker of the first one with an extension identified by the character '#'.  For example  AAPL for Apple and AAPL#1 for the second record.
 
-In this case Quote Loader will look up the price for AAPL but save that price to both the AAPL and AAPL#1 records. This is explained further in [Duplicate Tickers](https://bitbucket.org/mikerb/moneydance-2019/wiki/Duplicate-Tickers).
+In this case Quote Loader will look up the price for AAPL but save that price to both the AAPL and AAPL#1 records. This is explained further in [Duplicate Tickers](https://github.com/mrbray99/moneydanceproduction/wiki/Duplicate-Tickers).
 
 ## Start
 
@@ -66,9 +66,9 @@ The Securities and Exchange Rate tables can be sorted on all columns except the 
 
 The data is described on the following pages:
 
-* [Securities](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote-Loader-Securities)
-* [Exchange Rates](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote-Loader-Exchange-Rates)
-* [Parameters](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote-Loader-Parameters)
+* [Securities](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Securities)
+* [Exchange Rates](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Exchange-Rates)
+* [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)
 
 It is possible to change how Exchange Rates are viewed using the options on the Parameters tab.  You can choose to have Exchange Rates and Securities on the same tab in which case it will look like this:
 
@@ -78,4 +78,4 @@ The line between the two tables can be moved up or down to suit.
 
 ## Exporting Data ##
 
-Quote Loader can also output data to a Comma Separated Value (CSV) file. ([see Exporting Data](https://bitbucket.org/mikerb/moneydance-2019/wiki/Quote Loader Exporting)).
+Quote Loader can also output data to a Comma Separated Value (CSV) file. ([see Exporting Data](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Exporting)).
