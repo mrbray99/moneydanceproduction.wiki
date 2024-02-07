@@ -4,13 +4,13 @@ Data Selection Groups determine which records will be output in a Report.You can
 
 You manage groups using the Main Screen as shown below:
 
-![reportwritermaindsg.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2187099532-reportwritermaindsg.jpg)
+![reportwritermaindsg.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/reportwritermaindsg.jpg)
 
 You can Add (1), Edit (2), Copy (3) or Delete(4) and entry.  You need to select an entry before editing, copying or deleting it.
 
 When you add or edit an entry you are presented with the following screen:
 
-![rwdsglabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2618894552-rwdsglabel.jpg)
+![rwdsglabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwdsglabel.jpg)
 
 You must enter a name (1).  If the name already exists you will be asked if you wish to overwrite the existing record.
 
@@ -20,7 +20,7 @@ If no fields are selected then all fields are output.
 
 If you wish to limit the fields output click on the Fields button (3) next to the record.  You will be presented with the following screen.
 
-![rwdsgfldlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1836491314-rwdsgfldlabel.jpg)
+![rwdsgfldlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwdsgfldlabel.jpg)
 
 The names of the fields (7) should correspond to the various field names used within Moneydance. A complete list of fields is available [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report Writer Fields).
 
