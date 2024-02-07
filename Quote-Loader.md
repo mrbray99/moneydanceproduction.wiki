@@ -2,16 +2,16 @@
 
 Welcome to the wiki for the Moneydance Quote Loader Extension. This is a new version of the popular extension being used by several users to download Security prices and Exchange Rates.
 
-This help text will help you make the best use of the extension, however, if you want a more detailed explanation and a short video see the PDF's and video developed by Derek Kent in the [downloads area](https://github.com/mrbray99/moneydanceproduction/downloads/)
+This help text will help you make the best use of the extension, however, if you want a more detailed explanation and a short video see the PDF's and video developed by Derek Kent in the [downloads area](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads)
 
 
 **Please note: This extension uses 'screen scraping' to capture the prices, i.e it mimics a user and copies the price from the web page.  The two sources, FT.com and Yahoo.com provide the prices for free as long as you are using the data for your own personal use.  Should they change their policies this extension may stop working.  Please do not use the data obtained from this extension for commercial gain.**
 
-In December 2022 Yahoo changed its web pages.  This caused this extension to stop working with Yahoo sources.  This was fixed, however, the Yahoo source does not give a Trade Date for the price.  This led to the development of the Yahoo + TD source which does have the trade date.  **This source uses an unsupported API of Yahoo.  Be warned it could be removed at any time.**
+In December 2022 Yahoo changed its web pages.  This caused this extension to stop working with Yahoo sources.  This was fixed, however, the Yahoo source does not give a Trade Date for the price.  This led to the development of the Yahoo + TD source which does have the trade date.  **This source uses an unsupported API of Yahoo.  Be warned it could be removed at any time.** In fact in 2023 Yahoo changed the API and kept on changing it.  Therefore the Source Yahoo+TD now uses the first line of the Yahoo History page.
 
 You use this extension at your own risk.  I am not part of The Infinite Kind support and I am providing this extension for free.  Support is on an 'As Available' basis.
 
-## What does the extension do?##
+## What does the extension do?
 
 The extension downloads the current price for Securities and/or Exchange Rates.  It displays all of your securities that have holdings.  You can also choose to display securities that do not have holdings (include Zero Accounts) and/or currencies (Process Currencies). 
 
@@ -24,7 +24,7 @@ Quote Loader is designed to be used in two modes:
 * Manual Mode - you set up the parameters as required and execute the 'Get Prices' action
 * Automatic Mode - Quote Loader gets loaded when Moneydance is opened. It works out whether or not a run should be made (based on your Parameters) and if so executes the run.  You can not open Quote Loader whilst an Automatic run is executing.
 
-See [Automatic Running](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Automatic Running) and [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Parameters).
+See [Automatic Running](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Automatic-Running) and [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters).
 
 ## Exchange Tickers
 
@@ -34,7 +34,7 @@ Moneydance is designed to only have one Security record per ticker, you then add
 
 In very rare cases you may need to have more than one record for a security.  This is not the norm but may be necessary.  In this case you should set the ticker on the second security record to the ticker of the first one with an extension identified by the character '#'.  For example  AAPL for Apple and AAPL#1 for the second record.
 
-In this case Quote Loader will look up the price for AAPL but save that price to both the AAPL and AAPL#1 records. This is explained further in [Duplicate Tickers](https://github.com/mrbray99/moneydanceproduction-2019/wiki/Duplicate Tickers).
+In this case Quote Loader will look up the price for AAPL but save that price to both the AAPL and AAPL#1 records. This is explained further in [Duplicate Tickers](https://github.com/mrbray99/moneydanceproduction-2019/wiki/Duplicate-Tickers).
 
 ## Start
 
@@ -66,9 +66,9 @@ The Securities and Exchange Rate tables can be sorted on all columns except the 
 
 The data is described on the following pages:
 
-* [Securities](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Securities)
-* [Exchange Rates](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Exchange Rates)
-* [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Parameters)
+* [Securities](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Securities)
+* [Exchange Rates](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Exchange-Rates)
+* [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)
 
 It is possible to change how Exchange Rates are viewed using the options on the Parameters tab.  You can choose to have Exchange Rates and Securities on the same tab in which case it will look like this:
 
@@ -78,4 +78,4 @@ The line between the two tables can be moved up or down to suit.
 
 ## Exporting Data ##
 
-Quote Loader can also output data to a Comma Separated Value (CSV) file. ([see Exporting Data](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Exporting)).
+Quote Loader can also output data to a Comma Separated Value (CSV) file. ([see Exporting Data](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Exporting)).
