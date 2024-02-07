@@ -4,7 +4,7 @@
 
 This screen shows the loaded transactions from the .csv file and it looks like this:
 
-![securitytranload5label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//718934350-securitytranload5label.jpg)
+![securitytranload5label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload5label.jpg)
 
 Column (1) is the Ticker.  If it has a red background then the Ticker does not match a Ticker on a Security for the chosen Investment Account.
 
