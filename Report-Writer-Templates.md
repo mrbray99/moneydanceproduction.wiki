@@ -10,11 +10,11 @@ Jasper Report Templates are managed via Jasper Studio. You can create your own o
 
 The template will be tested and then made available to other users using this screen.  The screen shown below lists the templates in your JasperStudio workspace folder:
 
-![reportwritermaintem.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1315679389-reportwritermaintem.jpg)
+![reportwritermaintem.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/reportwritermaintem.jpg)
 
 Clicking on Button (1) will present the following screen:
 
-![rwtemlistlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3502029595-rwtemlistlabel.jpg)
+![rwtemlistlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwtemlistlabel.jpg)
 
 This is the list of available templates.  It is important to take note of the 'Required Records'.  The Data Selection Group you create to run this report must include these records.
 
