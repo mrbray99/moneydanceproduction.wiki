@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[File Display](File Display)>The Data Table
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[File Display](File-Display)>The Data Table
 
 ## Data Table
 
@@ -10,6 +10,6 @@ Certain fields have been blanked for privacy reasons.
 
 You can scroll down the table to show all fields available.
 
-**Note** If you are viewing an Account and you have selected 'View Transactions By Account' you can click on the **View Transactions** button and the transactions for that account will be displayed (see [Transactions](FDTrans)).  This will not display the other side of the transaction.  You need to select **VIew by File** to see both sides of the transaction.
+**Note** If you are viewing an Account and you have selected 'View Transactions By Account' you can click on the **View Transactions** button and the transactions for that account will be displayed (see [Transactions](File-Display-Transactions)).  This will not display the other side of the transaction.  You need to select **View by File** to see both sides of the transaction.
 
-[Prev](FDTree)-[Next](FDTrans)
+[Prev](File-Display-Transactions)-[Next](File-Display-Data-Tree)
