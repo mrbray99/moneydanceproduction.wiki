@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New Quote Loader)>Exporting Data
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Exporting Data
 
 Quote Loader downloads its data and stores it into Moneydance.  Some users need the data to be exported to an external file.
 
@@ -16,7 +16,7 @@ For options 1 and 2 if the tab shown is the Securities tab the data exported wil
 
 For option 3 if both Securities and Exchange Rates are run both will be exported but in different files.
 
-No data is exported if the Export Folder has not been set (see [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Parameters))
+No data is exported if the Export Folder has not been set (see [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters))
 
 The files generated will have the name will be 'priceexportyyyymmddhhmmss.csv' where yyyymmdd is the date and hhmmss is the time.
 
