@@ -13,7 +13,7 @@ This explanation is for the Security Price Load extension.  As the Security Hist
 
 Select the extension from the Extension Menu.  You will be presented with the following screen:
 
-![securitypriceloadv2022emptylabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitypriceloadv2022emptylabel.jpg)
+![securitypriceloadv2022emptylabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitypriceloadv2021emptylabel.jpg)
 Do the following:
 
 1. Click on Load File (1a) or Choose File (1b). You can paste the name of a file into the File Name box and then click on Load File or you can choose a file from a File Explorer window.
