@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[File Display](File Display)>The Tree
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[File Display](File-Display)>The Tree
 
 ## Tree
 
@@ -9,6 +9,6 @@ Clicking on each 'Branch' will expand the branch displaying the underlying data,
 
 ![fdtreeopen.jpg](https://bitbucket.org/repo/4oKeEz/images/4040961864-fdtreeopen.jpg)
 
-When you get to the bottom of a branch and you click on the entry the data for that record will be displayed in the [Data Table](FDData Table).
+When you get to the bottom of a branch and you click on the entry the data for that record will be displayed in the [Data Table](File-Display-Data-Table).
 
-[Prev](FDMenu)-[Next](FDData Table)
+[Prev](File-Display-Menu)-[Next](File-Display-Data-Table)
