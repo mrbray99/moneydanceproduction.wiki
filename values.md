@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Enter Values
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Enter Values
 
 # Entering the values
 
