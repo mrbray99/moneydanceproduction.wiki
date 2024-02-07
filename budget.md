@@ -4,13 +4,13 @@ Before you can use this extension you need to create your budgets within Moneyda
 
 Start the extension and you will see this window:
 
-![budgetgen2label.jpg](https://bitbucket.org/repo/9p4r4rA/images/1486461610-budgetgen2label.jpg)
+![budgetgen2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1486461610-budgetgen2label.jpg)
 
 If you have more than one budget click on the Budget drop down (1) and select the appropriate budget.
 
 If no budget exists or you wish to add a new one click on '+' (2).  You will be presented with this screen:
 
-![budgetnew.jpg](https://bitbucket.org/repo/9p4r4rA/images/3322019870-budgetnew.jpg)
+![budgetnew.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3322019870-budgetnew.jpg)
 
 This is the same as the Moneydance Add Budget screen.
 

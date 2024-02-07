@@ -6,7 +6,7 @@ The Budget Report provides a full comparison of budgets verses actuals.  It has 
 
 The initial screen looks like this:
 
-![reportparameters.jpg](https://bitbucket.org/repo/K6egeG/images/2983940914-reportparameters.jpg)
+![reportparameters.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2983940914-reportparameters.jpg)
 
 To use the Budget Report you:
 
@@ -56,7 +56,7 @@ To change a colour, click on the colour.  A colour picker will display.  Select 
 
 To generate the report click on **Generate**.  The report will be shown on a separate screen like this:
 
-![reportviewer.jpg](https://bitbucket.org/repo/K6egeG/images/512590738-reportviewer.jpg)
+![reportviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//512590738-reportviewer.jpg)
 
 Income values are shown as negative as per Moneydance.  Totals are shown for Income, Expenses and Overall total.
 
@@ -75,9 +75,9 @@ If you have chosen 'Roll Up' then when you display the transactions on parent ca
 
 The screen looks like this:
 
-![transactionviewer.jpg](https://bitbucket.org/repo/K6egeG/images/4000179697-transactionviewer.jpg)
+![transactionviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//4000179697-transactionviewer.jpg)
 
 If you click on an individual transaction you will see the details of the transaction which looks like this:
 
-![singletransaction.jpg](https://bitbucket.org/repo/K6egeG/images/3891042369-singletransaction.jpg)
+![singletransaction.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3891042369-singletransaction.jpg)
 

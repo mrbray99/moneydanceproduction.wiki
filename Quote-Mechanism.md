@@ -2,7 +2,7 @@
 
 The mechanism for retrieving Security Prices is started by clicking on 'Get Prices'. The screen will look like this:
 
-![quoteloadrunninglabel.jpg](https://bitbucket.org/repo/89dLaob/images/4084938963-quoteloadrunninglabel.jpg)
+![quoteloadrunninglabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//4084938963-quoteloadrunninglabel.jpg)
 
 The button will be greyed out whilst the quotes are retrieved.  When started all New Price entries (1) will be coloured Yellow to indicate the request has been submitted.  If it turns Green and a price appears then the request has been successful.  If it turns Red then the request has been unsuccessful.
 

@@ -40,7 +40,7 @@ In this case Quote Loader will look up the price for AAPL but save that price to
 
 When you start the extension you will see a screen similar to this:
 
-![quoteload3200mainlabel.jpg](https://bitbucket.org/repo/89dLaob/images/3229188288-quoteload3200mainlabel.jpg)
+![quoteload3200mainlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3229188288-quoteload3200mainlabel.jpg)
 
 Quote Loader has three sets of information:
 
@@ -72,7 +72,7 @@ The data is described on the following pages:
 
 It is possible to change how Exchange Rates are viewed using the options on the Parameters tab.  You can choose to have Exchange Rates and Securities on the same tab in which case it will look like this:
 
-![quoteload3200main2tabslabel.jpg](https://bitbucket.org/repo/89dLaob/images/2319043230-quoteload3200main2tabslabel.jpg)
+![quoteload3200main2tabslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2319043230-quoteload3200main2tabslabel.jpg)
 
 The line between the two tables can be moved up or down to suit.
 

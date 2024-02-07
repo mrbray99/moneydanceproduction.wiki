@@ -4,7 +4,7 @@
 
 This is the main screen for entering the expense or income patterns.  When you enter this for the first time for a new Budget it will contain a line for every Category defined to Moneydance with a type of expense or income depending on which button you clicked on.  If you do not need particular lines you can delete them.  Once deleted you can add them back in if you change your mind.  The screen is show below:
 
-![budgetgenentervalues.jpg](https://bitbucket.org/repo/K6egeG/images/2411196142-budgetgenentervalues.jpg)
+![budgetgenentervalues.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2411196142-budgetgenentervalues.jpg)
 
 It has three parts:
 

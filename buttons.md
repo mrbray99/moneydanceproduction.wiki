@@ -3,7 +3,7 @@
 # Buttons
 The buttons at the bottom of the window control the functions as follows:
 
-![buttonslabel.jpg](https://bitbucket.org/repo/K6egeG/images/559411380-buttonslabel.jpg)
+![buttonslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//559411380-buttonslabel.jpg)
 
 1. Add a new category - either you must have deleted some categories (see button 6) or added new ones using Tools->Categories within Moneydance.  **Note:** you will need to exit this window and reopen it if you do the latter.  See [Adding Categories](https://github.com/mrbray99/moneydanceproduction/wiki/add)
 2. And Button 7 - Select or Deselect all items.  This will set/unset the Select flag on each line

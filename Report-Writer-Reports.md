@@ -4,13 +4,13 @@ Report Definitions bring everything together.  You select the Data Selection Gro
 
 You manage reports using the Main Screen as shown below:
 
-![reportwritermainrep.jpg](https://bitbucket.org/repo/9p4r4rA/images/4135611730-reportwritermainrep.jpg)
+![reportwritermainrep.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//4135611730-reportwritermainrep.jpg)
 
 You can Add (1), Edit (2), Copy(3), Delete (4) or Run (5) a report.  You must select an entry before you can edit, delete or run it. Button (6) opens the output folder to allow you to manage the created file.
 
 When you add or edit a report you will be presented with the following screen.
 
-![rwreplabel.jpg](https://bitbucket.org/repo/9p4r4rA/images/3462233933-rwreplabel.jpg)
+![rwreplabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3462233933-rwreplabel.jpg)
 
 You must select a name (1), if the name already exists you will be asked if you wish to overwrite that entry.
 

@@ -8,7 +8,7 @@ This is the main results window.  Once you have calculated your budget values yo
 
 This window will contain an entry for each category in the values window that has an amount or has Roll Up selected.  The window looks like this:
 
-![generatelabel.jpg](https://bitbucket.org/repo/K6egeG/images/1292627201-generatelabel.jpg)
+![generatelabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1292627201-generatelabel.jpg)
 
 ## Roll Up
 

@@ -24,7 +24,7 @@ To cope with the above situation Quote Loader has the concept of Primary and Sec
 
 In Quote Loader the Securities table will contain both Primary and Secondary as shown below:
 
-![quoteloadduplicate.jpg](https://bitbucket.org/repo/89dLaob/images/3362838515-quoteloadduplicate.jpg)
+![quoteloadduplicate.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3362838515-quoteloadduplicate.jpg)
 
 In this example Security LLOY is the Primary and LLOY#2 and LLOY#3 are Secondary.  See the source is set to 'Copy from Primary'.  You will not be able to change this.  When the quote for LLOY is returned it will be copied to LLOY#2 and LLOY#3.
 

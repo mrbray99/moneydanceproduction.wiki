@@ -2,13 +2,13 @@
 
 The filter parameters available with Report Writer are defined in the 'Data Filter Parameters' screen on the main screen.  As shown here:
 
-![reportwritermaindfp.jpg](https://bitbucket.org/repo/9p4r4rA/images/3146972110-reportwritermaindfp.jpg)
+![reportwritermaindfp.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3146972110-reportwritermaindfp.jpg)
 
 To add a new entry click on button (1). To edit an existing filter set click on the required entry and click on button (2).  To copy an entry click on the required entry and click on button (3). To delete an entry click on the required entry and click on button (4).
 
 When creating or editing an entry you will be presented with the following screen:
 
-![rwdfplabel.jpg](https://bitbucket.org/repo/9p4r4rA/images/2498660411-rwdfplabel.jpg)
+![rwdfplabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2498660411-rwdfplabel.jpg)
 
 The fields are as follows:
 
@@ -44,7 +44,7 @@ The fields are as follows:
 
 When you use one of the selection buttons above the following screen is shown.
 
-![rwdfsel.jpg](https://bitbucket.org/repo/9p4r4rA/images/3810502584-rwdfsel.jpg)
+![rwdfsel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3810502584-rwdfsel.jpg)
 
 To select all of the entries click on 'Select All', to deselect all click on 'Deselect All'.  You can select individual entries, or if you select an entry when the entries below are indented then all of the 'sub' entries are also selected.  Click on OK to save and exit, Cancel to exit without saving.
 

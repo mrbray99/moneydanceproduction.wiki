@@ -8,7 +8,7 @@ In Automatic Mode the program is run on specified dates.  Each time MoneyDance i
 
 To control the run type use the options at the top of the screen, which look like this:
 
-![quoteloadlabeltop30202.jpg](https://bitbucket.org/repo/9p4r4rA/images/2373644778-quoteloadlabeltop30202.jpg)
+![quoteloadlabeltop30202.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2373644778-quoteloadlabeltop30202.jpg)
 
 There are two settings that need to be set up for automatic running.
 
@@ -42,7 +42,7 @@ The available run types are:
 
 If you select Daily you will be presented with this message:
 
-![quoteloademptydaily.jpg](https://bitbucket.org/repo/K6egeG/images/1162042978-quoteloademptydaily.jpg)
+![quoteloademptydaily.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1162042978-quoteloademptydaily.jpg)
 
 Just change the Next date (5) to the date of your first run.  The program will run daily from then on.  If you miss a day then it will run when MoneyDance is opened and then daily from then on.
 
@@ -50,7 +50,7 @@ Just change the Next date (5) to the date of your first run.  The program will r
 
 If you select Weekly you will be presented with this screen:
 
-![quoteloademptyweekly.jpg](https://bitbucket.org/repo/K6egeG/images/3997935384-quoteloademptyweekly.jpg)
+![quoteloademptyweekly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3997935384-quoteloademptyweekly.jpg)
 
 Select which day you wish the program to run.  If you miss that day then the program will run the next time you open MoneyDance.  It will then revert to the weekly schedule.
 
@@ -58,7 +58,7 @@ Select which day you wish the program to run.  If you miss that day then the pro
 
 If you select Monthly you will be presented with this screen:
 
-![quoteloademptymonthly.jpg](https://bitbucket.org/repo/K6egeG/images/407086225-quoteloademptymonthly.jpg)
+![quoteloademptymonthly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//407086225-quoteloademptymonthly.jpg)
 
 The options available to you are:
 
@@ -73,7 +73,7 @@ If you miss the day it will run the next time you open MoneyDance and then rever
 
 If you select Quarterly you will be presented with this screen:
 
-![quoteloademptyquarterly.jpg](https://bitbucket.org/repo/K6egeG/images/3890695972-quoteloademptyquarterly.jpg)
+![quoteloademptyquarterly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3890695972-quoteloademptyquarterly.jpg)
 
 The options available to you are:
 
@@ -87,7 +87,7 @@ If you miss the day it will run the next time you open MoneyDance and then rever
 
 If you select Yearly you will be presented with this message:
 
-![quoteloademptyyearly.jpg](https://bitbucket.org/repo/K6egeG/images/1329794007-quoteloademptyyearly.jpg)
+![quoteloademptyyearly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1329794007-quoteloademptyyearly.jpg)
 
 Just change the Next date (5) to the date of your first run.  The program will run each year on the same date. If you miss that day then it will run when MoneyDance is opened and then yearly from then on.
 

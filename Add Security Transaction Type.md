@@ -2,7 +2,7 @@
 
 When you click on **Add Transaction Type** the following screen is displayed:
 
-![securitytranload3label.jpg](https://bitbucket.org/repo/4oKeEz/images/3524130868-securitytranload3label.jpg)
+![securitytranload3label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3524130868-securitytranload3label.jpg)
 
 1. Enter a unique Transaction Type (1).  This must match the field in the .csv file
 2. Select the type of change (2).  There are five types:
