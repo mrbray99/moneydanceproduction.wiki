@@ -10,4 +10,4 @@ The screen has three areas.  The [menu](FDMenu) at the top, the [tree](FDTree) o
 
 If you have selected to view Transactions by File you can click on **View Transactions** at any time after you have clicked on **Generate**.  It will display the transactions in a separate window (see [Transactions](FDTrans)).
 
-[Next](FileDisplayMenu)
+[Next](File-Display-Menu)
