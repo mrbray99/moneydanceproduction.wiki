@@ -4,7 +4,7 @@ Before you can use this extension you need to create your budgets within Moneyda
 
 Start the extension and you will see this window:
 
-![budgetgen2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1486461610-budgetgen2label.jpg)
+![budgetgen2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/budgetgen2label.jpg)
 
 If you have more than one budget click on the Budget drop down (1) and select the appropriate budget.
 
