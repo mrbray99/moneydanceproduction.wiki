@@ -52,4 +52,4 @@ You can change the Investment Type (13) or Category (14) just by changing the dr
 
 5. Click on Load Data (10)
 
-[Next](View Security Transactions)
+[Next](View-Security-Transactions)
