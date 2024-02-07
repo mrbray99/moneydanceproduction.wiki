@@ -4,27 +4,27 @@ Quote Loader will automatically download and save the prices/rates for your Secu
 
 Quote Loader reads its Parameters and determines if an auto run is required.  It will start the run straight away if one is due.  If one is not due Quote Loader will check every hour to see if one is due.  If one is due Quote Loader will attempt to start an automatic run.  If you have Quote Loader open you will receive this message:
 
-![quoteloadtryingtorun.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3324607503-quoteloadtryingtorun.jpg)
+![quoteloadtryingtorun.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadtryingtorun.jpg)
 
 On the other hand if you try to open Quote Loader when an automatic run is running you will receive this message:
 
-![quoteloadrunningmessage.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2571102390-quoteloadrunningmessage.jpg)
+![quoteloadrunningmessage.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadrunningmessage.jpg)
 
 You can see when Quote Loader has finished as there will be a message in the Moneydance Status Bar at the bottom of the screen.
 
 On an automatic run Quote Loader will keep track of which quotes were unsuccessful.  If there are any problems you will receive this message:
 
-![quoteloadautoerrors.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1155543491-quoteloadautoerrors.jpg)
+![quoteloadautoerrors.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadautoerrors.jpg)
 
 After receiving this message open Quote Loader and the Price Date of those lines in error will be Red and will have an asterisk to the right of the date as shown here:
 
-![quoteloaderrlines.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3210864277-quoteloaderrlines.jpg)
+![quoteloaderrlines.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloaderrlines.jpg)
 
 ## Setting up Automatic Running ##
 
 Automatic Running is set up on the Parameters tab.  The top half of this screen has the Automatic Running Parameters which look like this:
 
-![quoteloadparmautolabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2628932153-quoteloadparmautolabel.jpg)
+![quoteloadparmautolabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadparmautolabel.jpg)
 
 The Automatic Running parameters are split into two sets, one for Securities and one for Exchange Rates.  Both sets work the same.
 
@@ -32,7 +32,7 @@ Before you set the parameters in each set you need to select when Automatic Runn
 
 To set up Automatic Running for Securities and/or Exchange Rates you need to set up the period Quote Loader should run.  Select field (2) for Securities and (3) for Exchange Rates.  You will be presented with the following options:
 
-![quoteloadperiod.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2487035967-quoteloadperiod.jpg)
+![quoteloadperiod.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadperiod.jpg)
 
 Depending on which option you choose you will be presented with different choices.  These are:
 
