@@ -4,11 +4,11 @@ Before you run the Quote Loader you need to set up your securities/currencies wi
 
 The first thing to decide is which of the three sources you wish to use for each Security/Currency.  You will see a screen like this:
 
-![quoteloadbottomlabel3041.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2361362287-quoteloadbottomlabel3041.jpg)
+![quoteloadbottomlabel3041.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadbottomlabel3041.jpg)
 
 In the Source column (1) select the source from FT (markets.ft.com), FT HD (markets.ft.com), Yahoo (finance.yahoo.com) or Yahoo HD (historical data).  If you wish to set all fields to the same source, right click on the 'Source' heading where you will be presented with a popup menu like this:
 
-![quoteloadsourceright3.JPG](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1442584824-quoteloadsourceright3.JPG)
+![quoteloadsourceright3.JPG](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadsourceright3.JPG)
 
 Select the option you want.
 
@@ -24,13 +24,13 @@ Once you have determined the source then you need to determine whether or not yo
 
 To select an Exchange left click on the Exchange field for the chosen line **and then double click the field**.  You will be presented with the following screen:
 
-![quoteloademptyexchange.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//4012633054-quoteloademptyexchange.jpg)
+![quoteloademptyexchange.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloademptyexchange.jpg)
 
 Select the required exchange and click on OK.  The exchange code will appear in the Exchange field.
 
 The current list of Exchanges can be found [here](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Exchanges).  If you wish to see the generated ticker code, **left click on the Exchange field and then right click on it.**  You will be presented with the following popup Menu:
 
-![quoteloadexchangeright.JPG](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//4169082257-quoteloadexchangeright.JPG)
+![quoteloadexchangeright.JPG](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadexchangeright.JPG)
 
 With this menu you can run a test which will issue a request to the Internet and display a message indicating if this was successful or an error.
 
