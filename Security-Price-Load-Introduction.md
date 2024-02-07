@@ -13,13 +13,13 @@ This explanation is for the Security Price Load extension.  As the Security Hist
 
 Select the extension from the Extension Menu.  You will be presented with the following screen:
 
-![securitypriceloadv2022emptylabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//613388290-securitypriceloadv2022emptylabel.jpg)
+![securitypriceloadv2022emptylabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitypriceloadv2022emptylabel.jpg)
 Do the following:
 
 1. Click on Load File (1a) or Choose File (1b). You can paste the name of a file into the File Name box and then click on Load File or you can choose a file from a File Explorer window.
 **The name of the last file loaded will be remembered, as will the directory where it was found**
 2. Select the appropriate file.  This will load the header information and any saved parameters.  The screen will change to:
-![securitypriceloadv2022label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2066412760-securitypriceloadv2022label.jpg)
+![securitypriceloadv2022label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitypriceloadv2022label.jpg)
 Then do the following:
 
 1. Select the column that has the Ticker code of the securities (2)
@@ -39,7 +39,7 @@ Then do the following:
 
 The following window is displayed:
 
-![securitydetail2020.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1683094967-securitydetail2020.jpg)
+![securitydetail2020.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitydetail2020.jpg)
 
 Either select the individual prices you wish to be updated or click on the box at the bottom of the table which will select every security that has a non zero new price.  Click on Save Selected Values and the securities will be updated with the price as of the date at the top of the window.  If you wish a different date change it before clicking the button.
 
