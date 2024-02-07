@@ -2,7 +2,7 @@
 
 Welcome to the wiki for the Moneydance Quote Loader Extension. This is a new version of the popular extension being used by several users to download Security prices and Exchange Rates.
 
-This help text will help you make the best use of the extension, however, if you want a more detailed explanation and a short video see the PDF's and video developed by Derek Kent in the [downloads area](https://github.com/mrbray99/moneydanceproduction/downloads/)
+This help text will help you make the best use of the extension, however, if you want a more detailed explanation and a short video see the PDF's and video developed by Derek Kent in the [downloads area](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads)
 
 
 **Please note: This extension uses 'screen scraping' to capture the prices, i.e it mimics a user and copies the price from the web page.  The two sources, FT.com and Yahoo.com provide the prices for free as long as you are using the data for your own personal use.  Should they change their policies this extension may stop working.  Please do not use the data obtained from this extension for commercial gain.**
