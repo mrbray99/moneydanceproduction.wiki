@@ -13,7 +13,7 @@ The extensions available are:
 
 2. [File Display](https://github.com/mrbray99/moneydanceproduction/wiki/File-Display) - if you are developing extensions for Moneydance and you wish to understand the contents of your file, this extension displays the contents of the current file. Latest Build 3036.
 
-3. [Security Price/History Load](https://github.com/mrbray99/moneydanceproduction/wiki/Security-Price-Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices. Latest Builds 3036.
+3. [Security Price/History Load](https://github.com/mrbray99/moneydanceproduction/wiki/Security-Price-and-HIstory-Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices. Latest Builds 3036.
 
 4. [Security Transaction Load](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file. Latest Build 3036.
 
