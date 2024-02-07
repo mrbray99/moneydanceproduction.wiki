@@ -21,7 +21,7 @@ The extensions available are:
 
 6. [Reporting](Reporting) - a generic utility that is used for all reports
 
-7. [Quote Loader](Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com. Latest Build 3037.
+7. [Quote Loader](New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com. Latest Build 3037.
 
 8. [QIF Loader](QIF-Loader) - loads a file of transactions in QIF format, allows the user to switch negative and positive values and then save to Moneydance. **Note:** This extension has not been verified by TIK. Latest Build 3027.
 
