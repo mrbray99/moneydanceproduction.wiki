@@ -1,7 +1,7 @@
 [Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[File Display](File-Display)>The Menu
 ## Menu
 
-![filedisplaymenulabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//684080357-filedisplaymenulabel.jpg)
+![filedisplaymenulabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/filedisplaymenulabel.jpg)
 
 Before you can see any data you need to select the data you want.  Each of the check boxes (1) identifies the type of data you wish to display.  Clicking on the ones you want and then click on the **Generate** button (3).
 
