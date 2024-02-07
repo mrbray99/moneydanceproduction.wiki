@@ -26,13 +26,13 @@ The Ticker codes can have the Exchange added to them.  The separator can be eith
 
 Select the extension from the Extension Menu.  You will be presented with the following screen:
 
-![securitytransload1label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3107727493-securitytransload1label.jpg)
+![securitytransload1label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload1label.jpg)
 
 Click on the Choose File icon (1).  This will load the header information from the chosen file into the field selection drop down boxes (3,4,6, 7 and 8).
 
 If you have previously saved the parameters this will also reload them from the file SecurityTransLoad.BPAM in the current Moneydance Document folder. For the first time it will present the following:
 
-![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//351571328-securitytranload2label.jpg)
+![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload2label.jpg)
 
 Do the following:
 
@@ -44,7 +44,7 @@ This will allow you to enter one Transaction Type (see [Add](Add Security Transa
 
 Once you have defined your transaction types it will look something like this:
 
-![securitytranload4label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3435761824-securitytranload4label.jpg)
+![securitytranload4label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload4label.jpg)
 
 You can change the Investment Type (13) or Category (14) just by changing the drop down list.  If you wish to change the Transaction Type you need to click on Chg (12).  You can delete a line by clicking on Delete(15).
 
