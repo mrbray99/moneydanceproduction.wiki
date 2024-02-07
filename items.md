@@ -6,7 +6,7 @@ This table has an entry for every Expense or Income Category defined within the 
 
 The table looks like this:
 
-![itemslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3567521242-itemslabel.jpg)
+![itemslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/itemslabel.jpg)
 
 ## Fields
 
