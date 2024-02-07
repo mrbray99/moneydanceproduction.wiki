@@ -32,7 +32,7 @@ Click on the Choose File icon (1).  This will load the header information from t
 
 If you have previously saved the parameters this will also reload them from the file SecurityTransLoad.BPAM in the current Moneydance Document folder. For the first time it will present the following:
 
-![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload2label.jpg)
+![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload2label.jpg)
 
 Do the following:
 
@@ -44,7 +44,7 @@ This will allow you to enter one Transaction Type (see [Add](Add Security Transa
 
 Once you have defined your transaction types it will look something like this:
 
-![securitytranload4label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload4label.jpg)
+![securitytranload4label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload4label.jpg)
 
 You can change the Investment Type (13) or Category (14) just by changing the drop down list.  If you wish to change the Transaction Type you need to click on Chg (12).  You can delete a line by clicking on Delete(15).
 
