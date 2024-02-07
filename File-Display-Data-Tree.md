@@ -5,6 +5,7 @@
 The **Tree** displays the various records within the data file.  This is empty until you click on **Generate** which will display this:
 
 ![tree closed.jpg](https://bitbucket.org/repo/4oKeEz/images/1891169429-tree%20closed.jpg)
+
 Clicking on each 'Branch' will expand the branch displaying the underlying data, for example clicking on the Accounts branch will display the types of Accounts selected and then clicking on a type of Account will display the individual accounts. 
 
 ![fdtreeopen.jpg](https://bitbucket.org/repo/4oKeEz/images/4040961864-fdtreeopen.jpg)
