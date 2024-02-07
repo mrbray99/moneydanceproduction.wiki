@@ -18,7 +18,7 @@ e.g
 Code,Stock,Units held,Price (p),Value (£),Cost (£),G/L (£),G/L (%)
 0387510,Fidelity Special Situations Inclusive - Class A - Accumulation (GBP),63.91,"2,749.00","1,756.89","1,489.25",267.64,17.97
 ```
-##Securities
+## Securities
 
 For Securities the Ticker codes can have the Exchange added to them.  The separator can be either a period (.) or a colon (:).  If you wish you can have the extension remove the Exchange before matching with the Moneydance security accounts.
 
@@ -34,7 +34,7 @@ Lastly the number of characters in the Ticker might be longer than that stored i
 
 Moneydance stores all Securities in a separate table.  If you add a Security to an Investment account a new Security Account is created.  If you register buys against that Security then you will have a non-zero account.  To load prices against a Security it should be within an Investment Account and have a holding, i.e. non-zero.  If you wish to load prices for other Securities you need to 'Include Zero Accounts'.  This will load any Security that has the 'Show on Summary Page' option ticked.  If this is not ticked you can not load a price using these extensions.
 
-##Currencies
+## Currencies
 
 Currency exchange rates must be in the following format **fffttt=X** where **fff** is the from currency and **ttt** is the to currency, eg.  **GBPUSD=X**.  This extension will look for the '=X' at the end and treat the line like a currency.
 
