@@ -65,7 +65,7 @@ The Report Writer should be in the list of extensions, click on Extensions and s
 
 When you run the Report Writer for the first time you will be presented with:
 
-![rwsetlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3650400953-rwsetlabel.jpg)
+![rwsetlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwsetlabel.jpg)
 
 You need to configure the folders.
 
@@ -95,7 +95,7 @@ When you click on button (8) the two files required for Jasper Reports (Moneydan
 
 The Main screen for Report Writer looks like this:
 
-![rwmainlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1850796574-rwmainlabel.jpg)
+![rwmainlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwmainlabel.jpg)
 
 Screen (1) is a list of JasperReports templates in the Report Directory.
 
@@ -111,37 +111,37 @@ Use button (5) to exit the extension, button (6) to modify the directories and d
 
 In most cases Report Writer uses Icons on it buttons rather than words.  The main Icons used are:
 
-![edit_node_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3389879034-edit_node_32px.png) - Edit selected record
+![edit_node_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/edit_node_32px.png) - Edit selected record
 
-![icons8-replicate-rows-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//4052962570-icons8-replicate-rows-32.png) - duplicate row
+![icons8-replicate-rows-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/icons8-replicate-rows-32.png) - duplicate row
 
-![delete_node_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//971418755-delete_node_32px.png) - delete selected record
+![delete_node_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/delete_node_32px.png) - delete selected record
 
-![exit_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//751378706-exit_32px.png) - close the extension
+![exit_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/exit_32px.png) - close the extension
 
-![print_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1418833526-print_32px.png) - run a Jasper Report
+![print_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/print_32px.png) - run a Jasper Report
 
-![icons8-spreadsheet-file-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//457973646-icons8-spreadsheet-file-32.png)- export chosen entry to a Spreadsheet
+![icons8-spreadsheet-file-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/icons8-spreadsheet-file-32.png)- export chosen entry to a Spreadsheet
 
-![icons8-export-csv-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//40457112-icons8-export-csv-32.png) - export chosen entry to a csv file
+![icons8-export-csv-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/icons8-export-csv-32.png) - export chosen entry to a csv file
 
-![icons8-add-database-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//95113106-icons8-add-database-32.png) - export chosen entry to a Database
+![icons8-add-database-32.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/icons8-add-database-32.png) - export chosen entry to a Database
 
-![add_node_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//111909263-add_node_32px.png) - add a new record
+![add_node_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/add_node_32px.png) - add a new record
 
-![001-checked.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3689815131-001-checked.png) - save and close a entry screen
+![001-checked.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/001-checked.png) - save and close a entry screen
 
-![002-cross.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3662919807-002-cross.png) - cancel the currrent update and close the data entry screen
+![002-cross.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/002-cross.png) - cancel the currrent update and close the data entry screen
 
-![settings_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1696693748-settings_32px.png) - edit settings
+![settings_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/settings_32px.png) - edit settings
 
-![help_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//53573201-help_32px.png) - display help
+![help_32px.png](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/help_32px.png) - display help
 
 # Using Report Writer 
 
 To use Report Writer you need to create a Data Selection Parameter entry, a Data Selection Group and a Reports entry. If you wish to use Jasper Reports you also need to create a Jasper Report template.  The following diagram shows how this works:
 
-![rwflow.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2604246857-rwflow.jpg)
+![rwflow.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwflow.jpg)
 
 The Data Selection Groups determine which Moneydance records will be output.  The Data Filter Parameters determine which of the selected records are output by applying a set of filters.  Finally the Reports bring this all together by selecting the Data Selection Group and the Data Filter Parameter entry to use for a report/output file.  Finally you specify what type of output you want, i.e. whether it is a comma separated values file, an Excel spreadsheet or an h2 database.
 
