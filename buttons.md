@@ -1,4 +1,4 @@
-![buttonslabel](https://github.com/mrbray99/moneydanceproduction/assets/35062732/d9b8f7fe-576e-4d02-bc84-7354d911571d)>Buttons
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Buttons
 
 # Buttons
 The buttons at the bottom of the window control the functions as follows:
