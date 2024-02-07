@@ -4,7 +4,7 @@
 
 The Exchange Rates Table looks like this:
 
-![quoteloadexchangerateslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3693450205-quoteloadexchangerateslabel.jpg)
+![quoteloadexchangerateslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadexchangerateslabel.jpg)
 
 The table is the same whether it is on a separate tab or on the same tab as the securities.
 
@@ -23,7 +23,7 @@ Select which source you wish to use for the Rate by clicking on the Source (2) a
 
 You can set every line by Right Clicking the Header for the Source column.  You will see a menu like this:
 
-![quoteloadsourcerightexch.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3512477969-quoteloadsourcerightexch.jpg)
+![quoteloadsourcerightexch.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadsourcerightexch.jpg)
 
 You can set all lines to the same source by selecting the appropriate line.
 
@@ -33,7 +33,7 @@ Once you have set up your settings click on 'Save Changes' (3) to save them to t
 
 The mechanism for retrieving Security Prices is started by clicking on 'Get Exchange Rates'. The screen will look like this:
 
-![quoteloadexchratesrunninglabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2349586173-quoteloadexchratesrunninglabel.jpg)
+![quoteloadexchratesrunninglabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadexchratesrunninglabel.jpg)
 
 The button will be greyed out whilst the quotes are retrieved.  When started all New Price entries (1) will be coloured Yellow to indicate the request has been submitted.  If it turns Green and a price appears then the request has been successful.  If it turns Red then the request has been unsuccessful.
 
