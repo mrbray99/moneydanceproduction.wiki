@@ -10,7 +10,7 @@ If you have more than one budget click on the Budget drop down (1) and select th
 
 If no budget exists or you wish to add a new one click on '+' (2).  You will be presented with this screen:
 
-![budgetnew.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3322019870-budgetnew.jpg)
+![budgetnew.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/budgetnew.jpg)
 
 This is the same as the Moneydance Add Budget screen.
 
