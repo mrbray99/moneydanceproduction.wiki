@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New Quote Loader)>Parameters
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Parameters
 
 The Parameters screen shows the various options available within Quote Loader.  These are split up into two types:
 
@@ -9,7 +9,7 @@ The screen looks like this:
 
 ![quoteloadparmtypes.jpg](https://bitbucket.org/repo/89dLaob/images/2681298418-quoteloadparmtypes.jpg)
 
-Automatic Running and the various parameters are described in [Automatic Running](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Automatic Running).
+Automatic Running and the various parameters are described in [Automatic Running](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Automatic-Running).
 
 ## Selection and Display Parameters ##
 
@@ -63,7 +63,7 @@ If Include Exchange Rates (6) is checked and this parameter is checked the Excha
 
 ## Exporting ##
 
-Quote Loader can export data.  This is explained in more detail in  [Exporting Data](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Exporting).  These parameters control when data will be exported.
+Quote Loader can export data.  This is explained in more detail in  [Exporting Data](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Exporting).  These parameters control when data will be exported.
 
 * CSV Output Export Folder (9)
 
