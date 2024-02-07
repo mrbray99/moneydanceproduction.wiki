@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Price Load](Security-Price-and-History-Load)>[Security Price Load Forward](Security-Price-Load-Forward)>Security Price Load Introduction
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Price Load](Security-Price-and-History-Load)>[Security Price Load Format](Security-Price-Load-Format)>Security Price Load Introduction
 ## Difference between the two extensions:
 
 This explanation is for the Security Price Load extension.  As the Security History Load extension is basically the same it does not have a separate Wiki page.  The differences between the two extensions are:
