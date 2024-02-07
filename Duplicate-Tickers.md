@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote-Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Duplicate Tickers
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Duplicate Tickers
 
 Within Moneydance Securities and Investment Accounts are separate records.  Investment Accounts can have several Securities assigned to it.  Securities can be assigned to several Investment Accounts.  Quote Loader deals with Securities and if it saves a price for a Security that change is reflected in all Investment Accounts that have that Security Assigned.
 
