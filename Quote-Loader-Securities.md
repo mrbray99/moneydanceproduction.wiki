@@ -4,7 +4,7 @@
 
 The securities table looks like this:
 
-![quoteload3200securitiestoplabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3400513375-quoteload3200securitiestoplabel.jpg)
+![quoteload3200securitiestoplabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteload3200securitiestoplabel.jpg)
 
 There will be an entry for each unique Ticker from your Investment Accounts. All Securities assigned to an Investment Account with a holding greater than zero will be listed.  In addition if you have selected 'Include Securities with no holdings' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)) the list will also contain those Securities that do not have holdings and those Securities in the Moneydance Securities Table that have 'Show on summary page' selected.
 
@@ -24,13 +24,13 @@ The Alt Ticker field is there so you can override the Ticker. See line 2 in the 
 
 The second field that affects Tickers is the exchange.  For example the Ticker for Apple on the New York exchange is AAPL so it does not need an exchange, however, if you wish the price from the NEO Toronto Exchange the Ticker is AAPL.NE.  To set this you need to double click on the Exchange column for the row you are interested in.  This will display a list of exchanges like this:
 
-![quoteloadexchanges.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1657750119-quoteloadexchanges.jpg)
+![quoteloadexchanges.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadexchanges.jpg)
 
 Select the exchange you are interested in and click on OK. You will see the selected Exchange in the Exchange column.  You can remove this by double clicking on the Exchange and choosing the top line of the Exchanges table.
 
 You can check what Ticker will be used by right clicking the Exchange field for the row you are interested in.  You will see a screen like this:
 
-![quoteloadexchangeright.JPG](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1995297546-quoteloadexchangeright.JPG)
+![quoteloadexchangeright.JPG](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadexchangeright.JPG)
 
 As you see you can test the ticker.  This will send a test to the selected source. You will receive a message saying whether or not the test was successful.
 
@@ -54,7 +54,7 @@ There are 5 different sources to select from. The are from two web sites: The Fi
 
 You can set every line by Right Clicking the Header for the Source column.  You will see a menu like this:
 
-![quoteloadsourceright4.JPG.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2039894892-quoteloadsourceright4.JPG.jpg)
+![quoteloadsourceright4.JPG.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadsourceright4.JPG.jpg)
 
 You can set all lines to the same source by selecting the appropriate line.
 
