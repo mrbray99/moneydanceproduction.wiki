@@ -10,7 +10,7 @@ Either, you must delete some categories from the list, or you must add more cate
 
 A list of available categories is presented:
 
-![add.jpg](https://bitbucket.org/repo/4nAe5d/images/add.jpg)
+![add.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/add.jpg)
 
 Just click on the categories you wish to add and click on Add Selected.
 
