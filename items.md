@@ -27,7 +27,7 @@ The table looks like this:
 
 You can use previous budget or actual amounts.  The total values for the previous period are totaled and then divided by the number of actual repeats in the period.  For example if your start and end days cover one year and the period for the line (field(5)) is monthly the total for the previous period will be divided by 12.  To access these figures select the amount you are interested in (it will turn Yellow) and right click.  Two menu choices are presented:
 
-![itemslabelpopup.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//1594979671-itemslabelpopup.jpg)
+![itemslabelpopup.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/itemslabelpopup.jpg)
 
 Select the appropriate entry.
 
