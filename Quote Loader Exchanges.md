@@ -57,6 +57,8 @@ The available exchanges are:
 |Muscat|Muscat Securities Market||:MUS||.ON|
 |Nairobi|Nairobi Stock Exchange||:NAI|||
 |NASDAQ|NASDAQ|||||
+|NASDAQ CCM|NASDAQ Consolidated Capital Market||:NAQ|||
+|NASDAQ CLP|NASDAQ Consolidated Large Cap||:NMQ|||
 |NASDAQ GLO|NASDAQ Global Select||:NSQ|||
 |NSE|National Stock Exchange of India||:NSI||.NS|
 |NYBOT|New York Board of Trade||||.NYB|
