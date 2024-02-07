@@ -9,7 +9,7 @@ For Transactions (2) you can display them either by account which will only work
 
 If you choose to display transactions by **File** you can display them at any time.
 
-Once you have made your selections click on **Generate** (3) to load the data into the [tree](File-Display-Transactions)
+Once you have made your selections click on **Generate** (3) to load the data into the [tree](File-Display-Data-Tree)
 
 
 [Prev](File-Display-Introduction)-[Next](File-Display-Data-Tree)
