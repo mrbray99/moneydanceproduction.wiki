@@ -6,7 +6,7 @@ The Budget Report provides a full comparison of budgets verses actuals.  It has 
 
 The initial screen looks like this:
 
-![reportparameters.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2983940914-reportparameters.jpg)
+![reportparameters.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/reportparameters.jpg)
 
 To use the Budget Report you:
 
@@ -14,7 +14,7 @@ To use the Budget Report you:
 * Load a parameter file
 * Enter the Start and End dates for the report
 * Determine if you wish the actuals to be rolled up
-* Select which income categories/accounts you wish to include in the reprot
+* Select which income categories/accounts you wish to include in the report
 * Select which expense categories/accounts you wish to include in the report
 
 You can save the parameters to a file.  This will be called *file name*.bprp and stored in the same directory as the Moneydance data.
@@ -29,7 +29,7 @@ All information on the screen is saved in the parameter file when you click on *
 
 ## Start and End Dates
 
-This can be any period as long as End Date is greater than Start Date.  The report produced will follow the period for the selected budget.  For example, if the budget has a Monthly period the report will contain one column for each month wiht the month starting on the 1st when selecting the Actuals.
+This can be any period as long as End Date is greater than Start Date.  The report produced will follow the period for the selected budget.  For example, if the budget has a Monthly period the report will contain one column for each month with the month starting on the 1st when selecting the Actuals.
 
 ## Income/Expense Categories
 
@@ -56,7 +56,7 @@ To change a colour, click on the colour.  A colour picker will display.  Select 
 
 To generate the report click on **Generate**.  The report will be shown on a separate screen like this:
 
-![reportviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//512590738-reportviewer.jpg)
+![reportviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/reportviewer.jpg)
 
 Income values are shown as negative as per Moneydance.  Totals are shown for Income, Expenses and Overall total.
 
@@ -75,9 +75,9 @@ If you have chosen 'Roll Up' then when you display the transactions on parent ca
 
 The screen looks like this:
 
-![transactionviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//4000179697-transactionviewer.jpg)
+![transactionviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/transactionviewer.jpg)
 
 If you click on an individual transaction you will see the details of the transaction which looks like this:
 
-![singletransaction.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3891042369-singletransaction.jpg)
+![singletransaction.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/singletransaction.jpg)
 
