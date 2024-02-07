@@ -10,11 +10,11 @@ Running Moneydance requires that your IDE has access to all of the Moneydance .j
 
 For Eclipse you add all of the Moneydance .jar's to your build path as external jars:
 
-![buildpath.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3016752197-buildpath.jpg)
+![buildpath.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/buildpath.jpg)
 
 Then create a debug configuration:
 
-![debug.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3045921810-debug.jpg)
+![debug.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/debug.jpg)
 
 Running your extension in debug mode will start Moneydance and will stop at the first breakpoint in your extension.
 
