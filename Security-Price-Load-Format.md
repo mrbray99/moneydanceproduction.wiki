@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Price Load](Security Price Load)>Security Price Load Format
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Price Load](Security-Price-and-History-Load)>Security Price Load Format
 
 ## File Format
 
@@ -44,4 +44,4 @@ Moneydance stores exchange rates for all currencies with the base currency, i.e 
 
 Lastly.  This extension will only deal with currencies that do not have the 'Hide on Summary' flag set.
 
-The next page gives more information: [Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Security Price Load Introduction)
+The next page gives more information: [Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Security-Price-Load-Introduction)
