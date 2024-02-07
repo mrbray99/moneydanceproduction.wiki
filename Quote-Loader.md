@@ -37,11 +37,11 @@ The screen is in three sections:
 
 These are described on the following pages:
 
-* [Run Options](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Run Options)
-* [Selection Criteria](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Selection Criteria )
-* [Price Options and Control Buttons](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Price Options)
+* [Run Options](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Run-Options)
+* [Selection Criteria](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Selection-Criteria )
+* [Price Options and Control Buttons](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Price-Options)
 
 ## Further Reading
 
 You can find more information in the PDFs and video written by Derek Kent. You will find them in 
-The [download](https://github.com/mrbray99/moneydanceproduction/downloads) folder.
+The [download](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads) folder.
