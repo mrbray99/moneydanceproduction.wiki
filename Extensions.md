@@ -5,9 +5,7 @@ A number of Extensions have been developed to help with understanding Moneydance
 
 THESE EXTENSIONS HAVE BEEN TESTED BUT YOU USE AT YOUR OWN RISK.  THE FUNCTIONAL TESTING HAS BEEN DONE ON WINDOWS. EACH EXTENSION HAS BEEN INSTALLED AND RUN ON MAC OSX AND DEBIAN LINUX.
 
-The information presented here is relevant for Moneydance 2019 only.  If you are running Moneydance 2015/2017 refer to the repository [Moneydance 2015](https://bitbucket.org/mikerb/moneydance-2015/wiki) for more information.
-
-**WARNING FROM MONEYDANCE BUILD 1899 THE INFINITE KIND HAS INTRODUCED STRICTER SECURITY FOR THE USE OF THIRD PARTY EXTENSIONS.  A NUMBER OF CHANGES HAVE BEEN MADE TO FIT IN WITH THIS.  NOTABLY THE MB INSTALLER EXTENSION HAS BEEN RETIRED AND QUOTE LOADER HAS BEEN RE-ENGINEERED TO USE A DIFFERENT BACKEND FOR RETRIEVING PRICES**
+The information presented here is relevant for Moneydance 2019 onwards. 
 
 The extensions available are:
 
