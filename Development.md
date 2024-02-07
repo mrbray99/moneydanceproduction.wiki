@@ -11,7 +11,7 @@ The information provided is basically in two parts:
  1. The Development Page [Link](http://infinitekind.com/developer)
  2. The Development Kit which contains the API and a blank extension to get you started.
 
-The first thing is to download the development kit and set up a project in your chosen IDE.  I use Eclipse and Windows so details here are to do with this environment.  I have the Java development kit, ANT and Git.
+The first thing is to download the development kit and set up a project in your chosen IDE.  I used Eclipse and then moved to IDEA, both on Windows so details here are to do with this environment.  I have the Java development kit, ANT and Git.
 
 The information presented here is an addendum to anything provided by Infinite Kind.
 
