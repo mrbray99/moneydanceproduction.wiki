@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New Quote Loader)>Securities
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote-Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Securities
 
 ## The Securities Table ##
 
@@ -6,9 +6,9 @@ The securities table looks like this:
 
 ![quoteload3200securitiestoplabel.jpg](https://bitbucket.org/repo/89dLaob/images/3400513375-quoteload3200securitiestoplabel.jpg)
 
-There will be an entry for each unique Ticker from your Investment Accounts. All Securities assigned to an Investment Account with a holding greater than zero will be listed.  In addition if you have selected 'Include Securities with no holdings' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Parameters)) the list will also contain those Securities that do not have holdings and those Securities in the Moneydance Securities Table that have 'Show on summary page' selected.
+There will be an entry for each unique Ticker from your Investment Accounts. All Securities assigned to an Investment Account with a holding greater than zero will be listed.  In addition if you have selected 'Include Securities with no holdings' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)) the list will also contain those Securities that do not have holdings and those Securities in the Moneydance Securities Table that have 'Show on summary page' selected.
 
-Quote Loader also helps with duplicate Tickers ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Duplicate Tickers)).
+Quote Loader also helps with duplicate Tickers ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Duplicate-Tickers)).
 
 Quote Loader retrieves prices from the various sources using the Ticker.  This is constructed from the three fields Ticker (2), Alt Ticker (3) and Exch Mod(4).  
 
@@ -48,7 +48,7 @@ There are 5 different sources to select from. The are from two web sites: The Fi
 * Yahoo+TD - retrieves the current price  from Yahoo Finance (note 2)
 * Yahoo HD - retrieves the current price and any missing prices since the last run from Yahoo Finance (note 1)
 
-**Note 1** - If you have selected 'Retrieved Missed Prices' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Parameters)) Quote Loader will retrieve all prices available since the Price Date (8).
+**Note 1** - If you have selected 'Retrieved Missed Prices' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)) Quote Loader will retrieve all prices available since the Price Date (8).
 
 **Note 2** - In December, 2022 Yahoo changed their web site and the Trade Date was no longer available.  The source Yahoo sets the Trade Date to the current date.  A new Source called Yahoo+TD was added, this does retrieve the Trade Date, however, it uses an unofficial call which maybe stopped by Yahoo.
 
@@ -62,4 +62,4 @@ You can also exclude the lines with 'Do not load' in them by selecting the botto
 
 ## Retrieving Prices ##
 
-Once you have set up your settings click on 'Save Changes' (9) to save them to the parameters file.  To get the prices click on 'Get Prices' which will execute the quote mechanism ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Mechanism)).
+Once you have set up your settings click on 'Save Changes' (9) to save them to the parameters file.  To get the prices click on 'Get Prices' which will execute the quote mechanism ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Mechanism)).
