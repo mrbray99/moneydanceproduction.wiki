@@ -10,7 +10,7 @@ The table looks like this:
 
 ## Fields
 
-1. Select - click this to select the item - see [Buttons](https://bitbucket.org/mikerb/moneydance/wiki/buttons) for how it is used
+1. Select - click this to select the item - see [Buttons](https://[bitbucket.org/mikerb/moneydance](https://github.com/mrbray99/moneydanceproduction/wiki/buttons) for how it is used
 2. Category - the name of the Category.  When the category is a sub-category of another it will be slightly indented.  Each category is treated separately.
 3. Roll Up - if the item has child categories you can set it to be calculated from the child categories.  If you do not select this field you can enter values independent of the child categories.  If you select the item then you will not be able to enter any values.  The amount and year amounts will be calculated as a sum of the underlying child categories.
 4. Amount - the amount that will be used to generate the budget amounts. **Note** this extension always deals in positive numbers.  If you are defining Income budgets do not put negative amounts here.  The amounts will be made negative when they are saved.
