@@ -1,8 +1,8 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[File Display](File Display)>Transactions
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[File Display](File-Display)>Transactions
 
 # Viewing the Transactions
 
-When you click on **View Transactions** you will see the transactions for the period/account you selected on the [Menu](FDMenu).  It will look like this:
+When you click on **View Transactions** you will see the transactions for the period/account you selected on the [Menu](File-Display-Menu).  It will look like this:
 
 ![transactions.jpg](https://bitbucket.org/repo/4oKeEz/images/3108687515-transactions.jpg)
 
@@ -14,4 +14,4 @@ If you wish to see more detail of an individual transaction click on the transac
 
 If there are any tags for the transaction these will also be displayed
 
-[Prev](FDData Table)-[Up](FDIntro)
+[Prev](File-Display-Data-Table)-[Up](File-Display-Introduction)
