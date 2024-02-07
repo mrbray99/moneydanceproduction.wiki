@@ -20,5 +20,5 @@ This extension also allows you to roll up actuals into parent categories where y
 
 ## Use
 
-This wiki has an overview of how to use this extension. Start with the [introduction](https://github.com/mrbray99/moneydanceproduction/wiki/brIntroduction)
+This wiki has an overview of how to use this extension. Start with the [introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Report-Introduction)
 
