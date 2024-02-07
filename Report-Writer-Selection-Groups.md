@@ -22,7 +22,7 @@ If you wish to limit the fields output click on the Fields button (3) next to th
 
 ![rwdsgfldlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwdsgfldlabel.jpg)
 
-The names of the fields (7) should correspond to the various field names used within Moneydance. A complete list of fields is available [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report Writer Fields).
+The names of the fields (7) should correspond to the various field names used within Moneydance. A complete list of fields is available [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Fields).
 
 To select a field click on the checkbox (8). If you wish to select all fields click on (9).
 
