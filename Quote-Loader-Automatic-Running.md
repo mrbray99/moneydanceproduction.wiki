@@ -38,7 +38,7 @@ Depending on which option you choose you will be presented with different choice
 
 ### Daily ###
 
-![quoteloademptydaily.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3722915283-quoteloademptydaily.jpg)
+![quoteloademptydaily.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloademptydaily.jpg)
 
 You need to set the Next Run date (6) or (8) to the date you wish the runs to start.
 
@@ -46,19 +46,19 @@ You need to set the Next Run date (6) or (8) to the date you wish the runs to st
 
 Choose the day of the week you wish the Automatic Run to occur using this screen:
 
-![quoteloademptyweekly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3636856416-quoteloademptyweekly.jpg)
+![quoteloademptyweekly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloademptyweekly.jpg)
 
 ### Monthly ###
 
 Choose the day of the month you wish the Automatic Run to occur using this screen:
 
-![quoteloademptymonthly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//710664398-quoteloademptymonthly.jpg)
+![quoteloademptymonthly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloademptymonthly.jpg)
 
 ### Quarterly ###
 
 Choose the day of the quarter you wish the Automatic Run to occur using this screen:
 
-![quoteloademptyquarterly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3485586258-quoteloademptyquarterly.jpg)
+![quoteloademptyquarterly.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloademptyquarterly.jpg)
 
 ### Annual ###
 
