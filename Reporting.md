@@ -16,7 +16,7 @@ The utility is used in the following reports:
 
 All reports are displayed in a standard format:
 
-![reportviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3604722251-reportviewer.jpg)
+![reportviewer.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/reportviewer.jpg)
 
 The standard fields are:
 
@@ -29,6 +29,6 @@ In Moneydance all reports are scaled to fit one page wide.  If the data is too l
 
 When you click on **Print** the  utility asks the user to select a printer.  At this point you should choose the orientation for the report using the printer properties.  When you click on OK/Print the utility will ask you to select the number of pages for the width.  The following is displayed:
 
-![pages.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2239805704-pages.jpg)
+![pages.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/pages.jpg)
 
 Select the width of the report and click on OK.  The report will be generated and sent to the printer.
