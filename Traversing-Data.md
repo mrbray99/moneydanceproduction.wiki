@@ -52,7 +52,7 @@ As mentioned accounts and categories are the same, they are all Accounts.  With 
 
 Accounts are held in a heirarchy, i.e.  Each Account can have 0 or more subaccounts but only 1 parent account.  You traverse the accounts by getting a list of accounts for a particular Account and then iterating for each account in the list, e.g:
 
-
+![Account Hierarchy](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/moneydanceaccounts.jpg)
 
 You use *getSubAccountCount()* to tell you how many subaccounts there are and then you can run through each account using *getSubAccount(i)*.
 
