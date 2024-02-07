@@ -11,4 +11,4 @@ Clicking on each 'Branch' will expand the branch displaying the underlying data,
 
 When you get to the bottom of a branch and you click on the entry the data for that record will be displayed in the [Data Table](File-Display-Data-Table).
 
-[Prev](File-Display-Menu)-[Next](File-Display-Data-Table)
+[Prev](File-Display-Menu)-[Next](File-Display-Transactions)
