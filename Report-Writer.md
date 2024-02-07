@@ -22,7 +22,7 @@ The data that can be extracted is:
 * Currency Rates
 * Reminders
 
-By default all records are extracted, however, you can apply a number of filters which will restrict the records that will be extracted (see **[Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filters)**).
+By default all records are extracted, however, you can apply a number of filters which will restrict the records that will be extracted (see **[Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Filters)**).
 
 
 # Output Formats #
@@ -42,12 +42,12 @@ When selecting which record types to output you can select the fields that will 
 
 Moneydance stores data using internal identifiers and Report Writer does output these identifiers as part of the main record. For example on the Account record the id of that record is output as well as the Account Name.  When another record has a field that references another record the Name of that record is used.  For example transactions contain a field for the Account, the Account Name is output in transaction records.
 
-See **[Fields](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions/Report%20Writer%20Fields)** for a list of fields available.
+See **[Fields](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Fields)** for a list of fields available.
 
 
 # Main Screen and Setup #
 
-First you need to download the extension and install it.  The file is called ReportWriter.mxt and it is stored in the Mike Bray Moneydance Download folder (see **[Downloads](https://github.com/mrbray99/moneydanceproduction/downloads)**.  Do the following:
+First you need to download the extension and install it.  The file is called ReportWriter.mxt and it is stored in the Mike Bray Moneydance Download folder (see **[Downloads](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads)**.  Do the following:
 
 1. Click on the file and download it to your computer.
 2. Run Moneydance
@@ -153,8 +153,8 @@ For example, you can create a Data Filter Parameters entry that just has from an
 
 How to use the Report Writer User Interface is described on the following pages:
 
-* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Templates)**
-* **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filters)**
-* **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20Parameters)**
-* **[Data Selection Groups](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Selection%20Groups)**
-* **[Reports](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Reports)**
+* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Templates)**
+* **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Filters)**
+* **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Filter-Parameters)**
+* **[Data Selection Groups](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Selection-Groups)**
+* **[Reports](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Reports)**
