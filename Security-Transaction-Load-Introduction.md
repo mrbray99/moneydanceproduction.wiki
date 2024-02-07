@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Investment accounts in Moneydance have two types of accounts, the Investment Account itself which manages the cash balance and individual Security Accounts which handle an individual Security holdings.  The Security Account manges the value of the holding which is the number of shares times the current price plus any dividends/bonuses/costs.
+Investment accounts in Moneydance have two types of accounts, the Investment Account itself which manages the cash balance and individual Security Accounts which handle an individual Security holdings.  The Security Account manages the value of the holding which is the number of shares times the current price plus any dividends/bonuses/costs.
 
 This extension takes a .csv file of transactions and applies them to either the Investment Account or a Security Account.  Each file can only be applied to a particular Investment Account.
 
@@ -48,7 +48,7 @@ Once you have defined your transaction types it will look something like this:
 
 You can change the Investment Type (13) or Category (14) just by changing the drop down list.  If you wish to change the Transaction Type you need to click on Chg (12).  You can delete a line by clicking on Delete(15).
 
-4. Save the parameters(11).  If you do this the parameters are reloaded next time you use the extension once you have choosen the input file
+4. Save the parameters(11).  If you do this the parameters are reloaded next time you use the extension once you have chosen the input file
 
 5. Click on Load Data (10)
 
