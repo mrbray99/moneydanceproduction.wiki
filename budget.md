@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Select Budget
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen)>[Introduction](https://github.com/mrbray99/moneydanceproduction/wiki/Introduction)>Select Budget
 
 Before you can use this extension you need to create your budgets within Moneydance.  Use Tools->Budget Manager and create a new entry with the appropriate period type.  **Note:** do not choose **Mixed** as this the 'old' style Budget and is not supported by this extension.
 
