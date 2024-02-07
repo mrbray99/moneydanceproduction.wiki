@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Transaction Load](Security Transaction Load)>Security Transaction Load Introduction
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Transaction Load](Security-Transaction-Load)>Security Transaction Load Introduction
 
 ## Purpose
 
