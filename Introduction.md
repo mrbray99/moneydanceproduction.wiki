@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen)>Introduction
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/home)->[Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen)>Introduction
 
 # Introduction
 
