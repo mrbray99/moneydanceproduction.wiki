@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New Quote Loader)>Exchange Rates
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Exchange Rates
 
 ##The Exchange Rates Table##
 
@@ -8,7 +8,7 @@ The Exchange Rates Table looks like this:
 
 The table is the same whether it is on a separate tab or on the same tab as the securities.
 
-There will be a line for each Currency that has the 'Show on Summary Page' flag selected in the Moneydance Currency Table.  The Ticker(1) is the Currency Code.  If the code ends with '-' then it is a Crypto Currency.  Read the PDF by Derek Kent about how Quote Loader deals with Crypto Currencies and Index values ([see Crypto and Market Indices](https://github.com/mrbray99/moneydanceproduction/downloads) Quote_Loader_Extension_Moneydance_2019_to_2022_Handling_Cryptocurrencies_and_Market_Indices__Futures).
+There will be a line for each Currency that has the 'Show on Summary Page' flag selected in the Moneydance Currency Table.  The Ticker(1) is the Currency Code.  If the code ends with '-' then it is a Crypto Currency.  Read the PDF by Derek Kent about how Quote Loader deals with Crypto Currencies and Index values ([see Crypto and Market Indices](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads) Quote_Loader_Extension_Moneydance_2019_to_2022_Handling_Cryptocurrencies_and_Market_Indices__Futures).
 
 Select which source you wish to use for the Rate by clicking on the Source (2) and selecting the appropriate source.  Your choices are:
 
@@ -17,7 +17,7 @@ Select which source you wish to use for the Rate by clicking on the Source (2) a
 * Yahoo+TD - retrieves the current price  from Yahoo Finance (note 2)
 * Yahoo HD - retrieves the current price and any missing prices since the last run from Yahoo Finance (note 1)
 
-**Note 1** - If you have selected 'Retrieved Missed Prices' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Parameters)) Quote Loader will retrieve all prices available since the Price Date (4).
+**Note 1** - If you have selected 'Retrieved Missed Prices' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)) Quote Loader will retrieve all prices available since the Price Date (4).
 
 **Note 2** - In December, 2022 Yahoo changed their web site and the Trade Date was no longer available.  The source Yahoo sets the Trade Date to the current date.  A new Source called Yahoo+TD was added, this does retrieve the Trade Date, however, it uses an unofficial call which maybe stopped by Yahoo.
 
