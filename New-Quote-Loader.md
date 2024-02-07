@@ -72,7 +72,7 @@ The data is described on the following pages:
 
 It is possible to change how Exchange Rates are viewed using the options on the Parameters tab.  You can choose to have Exchange Rates and Securities on the same tab in which case it will look like this:
 
-![quoteload3200main2tabslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2319043230-quoteload3200main2tabslabel.jpg)
+![quoteload3200main2tabslabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteload3200main2tabslabel.jpg)
 
 The line between the two tables can be moved up or down to suit.
 
