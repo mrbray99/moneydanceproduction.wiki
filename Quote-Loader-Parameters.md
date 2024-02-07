@@ -7,7 +7,7 @@ The Parameters screen shows the various options available within Quote Loader.  
 
 The screen looks like this:
 
-![quoteloadparmtypes.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//2681298418-quoteloadparmtypes.jpg)
+![quoteloadparmtypes.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadparmtypes.jpg)
 
 Automatic Running and the various parameters are described in [Automatic Running](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Automatic-Running).
 
@@ -17,7 +17,7 @@ The parameters in the Blue box control what is included in your tables, how they
 
 The screen looks like this :
 
-![quoteloadparmlowerlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//285140221-quoteloadparmlowerlabel.jpg)
+![quoteloadparmlowerlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadparmlowerlabel.jpg)
 
 The screen is split up into 4 areas.
 
