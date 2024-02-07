@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New Quote Loader)>[Securities](https://github.com/mrbray99/moneydanceproduction/wiki/Quote Loader Securities)>Quote Mechanism
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>[Securities](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Securities)>Quote Mechanism
 
 The mechanism for retrieving Security Prices is started by clicking on 'Get Prices'. The screen will look like this:
 
@@ -14,7 +14,7 @@ Field 5 is the Trade Currency.  In a majority of cases this will be the same as 
 
 ## Pseudo Currencies ##
 
-Some Exchanges keep prices for different securities in what are known as Pseudo currencies.  For example the Financial Times keeeps the price for Berkeley Holdings (BKG) in pence and has a trade currency of GBX.  Moneydance keeps its Accounts in GBP. Quote Loader translates GBX to GBP using a table of 'Pseudo Currencies'. The table contains the following Pseudo Currencies:
+Some Exchanges keep prices for different securities in what are known as Pseudo currencies.  For example the Financial Times keeps the price for Berkeley Holdings (BKG) in pence and has a trade currency of GBX.  Moneydance keeps its Accounts in GBP. Quote Loader translates GBX to GBP using a table of 'Pseudo Currencies'. The table contains the following Pseudo Currencies:
 
 |Pseudo Currency|True Currency|Multiplier|
 |---------------|-------------|----------|
