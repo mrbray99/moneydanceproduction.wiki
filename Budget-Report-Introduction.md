@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Report)>Introduction
+[Home](home)>[Extensions](Extensions)>[Budget Report](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Report)>Introduction
 
 # Introduction
 
