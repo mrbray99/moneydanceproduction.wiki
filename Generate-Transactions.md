@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Transaction Load](Security Transaction Load)>Generate Transactions
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Transaction Load](Security-Transaction-Load)>Generate Transactions
 
 ## Generate Transactions
 
@@ -10,4 +10,4 @@ Click on the transactions you wish to save (1) or click on the box at the bottom
 
 Click on **Save Transactions** (3) to save the transactions to the data file.
 
-[Prev](View Security Transactions)
+[Prev](View-Security-Transactions)
