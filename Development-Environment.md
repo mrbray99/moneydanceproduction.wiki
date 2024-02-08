@@ -135,7 +135,7 @@ For Moneydance extensions you need to compile with ANT so the signature is added
 
 ## Use with Jetbrain's IDEA
 
-IDEA development environment has the same features as Eclipse plus a good interface to ANT. Add the ANT plugin to your environment (use File/Settings/Plugins) and then add your build.xml to the plugin.
+The IDEA development environment has the same features as Eclipse plus a good interface to ANT. Add the ANT plugin to your environment (use File/Settings/Plugins) and then add your build.xml to the plugin.
 
 You can use the same directory structure as Eclipse though IDEA will use a different directory for the compiled classes for its internal compiling.
 
