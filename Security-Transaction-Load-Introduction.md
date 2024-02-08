@@ -34,13 +34,12 @@ Click on the Choose File icon (1).  This will load the header information from t
 
 If you have previously saved the parameters this will also reload them from the file SecurityTransLoad.BPAM in the current Moneydance Document folder. For the first time it will present the following:
 
-![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload2label.jpg)
+![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload2label.jpg)
 
 Do the following:
 
-1. Select the columns for the five fields (3,4,6,7 and 8).  All five must be selected and must be different fields.
+1. Select the columns for the six fields (3,4,6,7,8 and 9).  The first five must be selected and must be different fields. Field (9) is optional but if selected can not be the same as any other field
 2. Determine whether or not the extension is to remove the Exchange from the Ticker (5)
-3. Add the Transaction codes by clicking on Add Transaction Type (9)
 
 This will allow you to enter one Transaction Type (see [Add](Add Security Transaction Type)).
 
