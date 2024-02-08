@@ -3,7 +3,7 @@
 
 When you create a loan account Moneydance will ask you for information about the loan from which it will calculate the payment schedule.  It is up to you to manage the payment schedule, Moneydance will only calculate the amount of the net payment.  You do this via a Reminder.
 
-The fields that you need to enter are described in the User Guide which can be found here [User Guide](https://infinitekind.zendesk.com/hc/en-us/articles/201220873-Moneydance-User-Guide).
+The fields that you need to enter are described in the User Guide which can be found in the Knowledge Base (see [Knowledge Base](https://infinitekind.tenderapp.com/kb)
 
 For the payments to be entered you need to create a Reminder.  This reminder will contain the correct transactions for your loan.  You will need to identify the account from which the payment will come.  Moneydance then calculates the transactions as follow:
 
