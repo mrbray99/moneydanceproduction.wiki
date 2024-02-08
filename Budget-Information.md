@@ -25,7 +25,7 @@ Budgeting is really a prediction of income/expense split by category.  Budget Re
 
 Budgeting is not a running budget of your accounts, ie. net worth.  You can not determine predicted cash flow from a budget.
 
-My Extension [Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen) provides a mechanism where you create model of income/expense for each category.  You then run the models which create the appropriate entries into your budget.  It only works with the _New Style_ budgets.
+My Extension [Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen) provides a mechanism where you create model of income/expense for each category.  You then run the models which create the appropriate entries into your budget.  It only works with the _New Style_ budgets. A second extension of mine is the [Budget Report](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Report) which allows you to create budget reports of actuals verses budgets;
 
 
 [Prev](Transaction-Information) [Next](Loans-and-Reminders)
