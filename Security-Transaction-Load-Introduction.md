@@ -34,7 +34,7 @@ Click on the Choose File icon (1).  This will load the header information from t
 
 If you have previously saved the parameters this will also reload them from the file SecurityTransLoad.BPAM in the current Moneydance Document folder. For the first time it will present the following:
 
-![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload2label.jpg)
+![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload1label.jpg)
 
 Do the following:
 
