@@ -40,17 +40,19 @@ Do the following:
 
 1. Select the columns for the six fields (3,4,6,7,8 and 9).  The first five must be selected and must be different fields. Field (9) is optional but if selected can not be the same as any other field
 2. Determine whether or not the extension is to remove the Exchange from the Ticker (5)
-
-This will allow you to enter one Transaction Type (see [Add](Add Security Transaction Type)).
+3. Add Transaction Types (10)
+This will allow you to enter one Transaction Type (see [Add](Add Security-Transaction-Type)).
 
 Once you have defined your transaction types it will look something like this:
 
-![securitytransload4label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload4label.jpeg)
+![securitytransload4label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload4label.jpg)
 
-You can change the Investment Type (13) or Category (14) just by changing the drop down list.  If you wish to change the Transaction Type you need to click on Chg (12).  You can delete a line by clicking on Delete(15).
+The Transaction Type (13) must match the text in the Type Field (3).  The Investment Type (15) is the type of Moneydance transaction and the Category (16) is the Moneydance Category to be used in the transaction.
 
-4. Save the parameters(11).  If you do this the parameters are reloaded next time you use the extension once you have chosen the input file
+You can change the any of the fields by clicking on the 'Chg' button (14).
 
-5. Click on Load Data (10)
+4. Save the parameters(12).  If you do this the parameters are reloaded next time you use the extension once you have chosen the input file
+
+5. Click on Load Data (11)
 
 [Next](View-Security-Transactions)
