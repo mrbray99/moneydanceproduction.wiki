@@ -55,4 +55,4 @@ You can change the any of the fields by clicking on the 'Chg' button (14).
 
 5. Click on Load Data (11)
 
-[Next](View-Security-Transactions)
+[Next](Add-Security-Transaction-Type)
