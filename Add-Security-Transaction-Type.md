@@ -16,4 +16,4 @@ When you click on **Add Transaction Type** the following screen is displayed:
 
 If the data is valid this screen will close.
 
-[prev](Security Transaction Load Introduction)-[Next](View Security Transactions)
+[prev](Security-Transaction-Load-Introduction)-[Next](View-Security-Transactions)
