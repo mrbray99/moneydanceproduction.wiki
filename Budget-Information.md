@@ -3,7 +3,7 @@
 
 There has been quite a lot of talk in the forums about **Budgets**.  Mainly because the budgeting capabilities of Moneydance are rudimentary at best.  Which has led to a plethora of extensions, mine ([see Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)) included.  I believe that there is also a misunderstanding on how budgets work.
 
-In Moneydance Budgets only work on Categories.  Basically you can enter how much expenditure/income you expect on a particular category and then report on actual verses budgeted.  These reports use Transaction type 2 and 3 (see [Transaction Information](Transaction Information)) for that reporting. 
+In Moneydance Budgets only work on Categories.  Basically you can enter how much expenditure/income you expect on a particular category and then report on actual verses budgeted.  These reports use Transaction type 2 and 3 (see [Transaction Information](Transaction-Information)) for that reporting. 
 
 There are two _Styles_ of budgets.  The _Old Style_ that has mixed budgeting intervals and the _New Style_ which sets the budget interval to Weekly, Bi-weekly, Monthly or Annual.  With the _Old Style_ you enter your expected income and expenses in a single screen and then you calculate it which creates a set of entries. In my opinion it is not very useful.  The _New Style_ allows you to enter different amounts against each category for each time period.  This creates a budget which shows budget verses actuals, though the user interface is quite cumbersome. 
 
