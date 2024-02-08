@@ -41,7 +41,7 @@ Do the following:
 1. Select the columns for the six fields (3,4,6,7,8 and 9).  The first five must be selected and must be different fields. Field (9) is optional but if selected can not be the same as any other field
 2. Determine whether or not the extension is to remove the Exchange from the Ticker (5)
 3. Add Transaction Types (10)
-This will allow you to enter one Transaction Type (see [Add](Add Security-Transaction-Type)).
+This will allow you to enter one Transaction Type (see [Add](Add-Security-Transaction-Type)).
 
 Once you have defined your transaction types it will look something like this:
 
