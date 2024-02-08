@@ -118,7 +118,7 @@ At the bottom of <target> </target> pair for your extension place the following 
 
 	    <delete file="${dist}/extensionname.mxt" verbose="true" failonerror="false" />
 	    <move file="./s-extensionname.mxt" tofile="${dist}/extensionname.mxt" 	verbose="true" failonerror="false" />
-	    <copy file="${dist}/extensionname.mxt" tofile="${install}/extension.mxt"
+	    <copy file="${dist}/extensionname.mxt" tofile="${install}/extensionname.mxt"
 
 ```
 Remember to change 'extensionname' to the name of your extension.
