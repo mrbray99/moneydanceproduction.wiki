@@ -1,4 +1,4 @@
-[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Transaction Load Introduction](Security Transaction Load Introduction)>Add Security Transaction Type
+[Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Security Transaction Load](Security-Transaction-Load)>Add Security Transaction Type
 
 When you click on **Add Transaction Type** the following screen is displayed:
 
