@@ -9,11 +9,11 @@ The information presented here is relevant for Moneydance 2019 onwards.
 
 The extensions available are:
 
-1. A [Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance. Latest build 3009.
+1. A [Budget Generator](https://github.com/mrbray99/moneydanceproduction/wiki/Budget-Gen) - the 'New' format budgets within Moneydance have prescribed periods and start dates.  This extension allows you to enter different cost patterns and then generate the appropriate budget entries within Moneydance. Latest build 3036.
 
 2. [File Display](https://github.com/mrbray99/moneydanceproduction/wiki/File-Display) - if you are developing extensions for Moneydance and you wish to understand the contents of your file, this extension displays the contents of the current file. Latest Build 3036.
 
-3. [Security Price/History Load](https://github.com/mrbray99/moneydanceproduction/wiki/Security-Price-and-HIstory-Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices. Latest Builds 3036.
+3. [Security Price/History Load](https://github.com/mrbray99/moneydanceproduction/wiki/Security-Price-and-History-Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices. Latest Builds 3036.
 
 4. [Security Transaction Load](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file. Latest Build 3036.
 
@@ -21,15 +21,11 @@ The extensions available are:
 
 6. [Reporting](Reporting) - a generic utility that is used for all reports
 
-7. [Quote Loader](New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com. Latest Build 3037.
+7. [Quote Loader](New-Quote-Loader) - captures new security and currency prices from FT.com or Yahoo.com. Latest Build 3204.
 
-8. [QIF Loader](QIF-Loader) - loads a file of transactions in QIF format, allows the user to switch negative and positive values and then save to Moneydance. **Note:** This extension has not been verified by TIK. Latest Build 3027.
+8. [QIF Loader](QIF-Loader) - loads a file of transactions in QIF format, allows the user to switch negative and positive values and then save to Moneydance. **Note:** This extension has not been verified by TIK. Latest Build 3205.
 
 9. [Report Writer](Report-Writer) - a general reporting and data export extension.  This extension can out put selected Moneydance data into a Spreadsheet, a set of .csv files or an h2 database.  You can also run the database against a report template created using the JasperSoft Jasper Studio.
-
-## Upgrading
-
-If you are upgrading from Moneydance 2017 to Moneydance 2019 and have used my extensions in the past you need to update all extensions to the 2019 version.  Your parameters will be saved, however, the preferences will need to be reset.
 
 ## Preferences
 
@@ -40,10 +36,6 @@ Each Extension stores preferences in a file in the data directory of the current
 In addition to the Preferences certain extensions store parameters in other files.  This data needs to be saved by the user.  Each extension that uses such a file will have a 'Save Parameters' button. See [Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Parameters) for the names of the various files created.
 
 ## Download
-
-**If you were a user of the MB Installer (extinstaller.mxt) it has been retired.  Please use the MD Manage Extensions menu choice to remove it**
-
-**IMPORTANT: The Quote Loader extension is now a single application.  You should remove the Rhumba extesion as above.  If you wish to tidy up your installation. Close MD after you have removed Rhumba and delete the folder .moneydance/fmodules/.rhumba. This is not a requirement**
 
 The Quote Loader extension is now available from The Infinite Kind via the 'Manage Extension' tab under Extensions.  Alternatively you can download it from this site as set out below.
 
