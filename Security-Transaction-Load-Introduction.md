@@ -28,13 +28,13 @@ The Ticker codes can have the Exchange added to them.  The separator can be eith
 
 Select the extension from the Extension Menu.  You will be presented with the following screen:
 
-![securitytransload1label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload1label.jpg)
+![securitytransload1label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytranload1label.jpg)
 
 Click on the Choose File icon (1).  This will load the header information from the chosen file into the field selection drop down boxes (3,4,6, 7 and 8).
 
 If you have previously saved the parameters this will also reload them from the file SecurityTransLoad.BPAM in the current Moneydance Document folder. For the first time it will present the following:
 
-![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload1label.jpg)
+![securitytranload2label.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/securitytransload2label.jpg)
 
 Do the following:
 
