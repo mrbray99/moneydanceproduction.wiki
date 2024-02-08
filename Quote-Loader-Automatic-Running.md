@@ -1,6 +1,8 @@
 [Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Automatic Running
 
-Quote Loader will automatically download and save the prices/rates for your Securities and/or Exchange Rates.  It does this by running in the background which is started when Moneydance is opened.
+Quote Loader will automatically download and save the prices/rates for your Securities and/or Exchange Rates.  It does this by running in the background.
+
+Moneydance loads all of its registered Extensions when it is started.  Quote Loader uses this facility to determine if automatic running is required and when it should occur.
 
 Quote Loader reads its Parameters and determines if an auto run is required.  It will start the run straight away if one is due.  If one is not due Quote Loader will check every hour to see if one is due.  If one is due Quote Loader will attempt to start an automatic run.  If you have Quote Loader open you will receive this message:
 
