@@ -32,7 +32,7 @@ This is done by calling:
 #!java
 
 
-Rootaccount root = getUnprotectedContext().getRootAccount();
+Account root = context().getRootAccount();
 ```
 ## AccountBook
 
@@ -42,7 +42,7 @@ The current AccountBook is no longer contained within an AccountBookModel.  In f
 ```
 #!Java
 
-	    objAcctBook = extension.getUnprotectedContext().getCurrentAccountBook();
+	    acctBook = context().getCurrentAccountBook();
 
 ```
 
@@ -61,7 +61,7 @@ eg.
 ```
 #!Java
 
- RootAccount root = this.getUnprotectedContext().getRootAccount();
+ Account root = context().getRootAccount();
 	     int sz = root.getSubAccountCount();
 	     for(int i=0; i<sz; i++) {
 	       Account acct = root.getSubAccount(i);
