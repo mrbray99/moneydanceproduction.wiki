@@ -13,7 +13,7 @@ You use this extension at your own risk.  I am not part of The Infinite Kind sup
 
 ## What does the extension do?
 
-The extension downloads the current price for Securities and/or Exchange Rates.  Initially it displays all of your securities that have holdings, however, you can also include Securities you are interested in even if you do not have any holdings.  You can also choose to display these by including Zero Accounts and/or currencies (Process Currencies). 
+The extension downloads the current price for Securities and/or Exchange Rates.  Initially it displays all of your securities that have holdings, however, you can also include Securities you are interested buy do not have any holdings.  You can also choose to display these by including Zero Accounts and/or currencies (Process Currencies). 
 
 Note: Securities with no holdings and Currencies will only be displayed if they have the 'Show on Summary Page' option ticked.
 
