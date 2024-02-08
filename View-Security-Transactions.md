@@ -18,4 +18,4 @@ Only rows that have no colours can be selected (5).  You can select all availabl
 
 Once you have selected the rows to process click on **Generate Transactions** (7).
 
-[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/Security-Transaction-Load-Introduction)-[Next](Generate-Transactions)
+[Prev](https://github.com/mrbray99/moneydanceproduction/wiki/Add-Security-Transaction-Type)-[Next](Generate-Transactions)
