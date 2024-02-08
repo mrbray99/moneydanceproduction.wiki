@@ -18,6 +18,8 @@ The file can contain as many columns as you like but it must contain the followi
 * A value
 * A Description
 
+In addition it can contain a field for units, i.e. the number of shares in a buy or sale.
+
 Values can have commas in them but the price with a comma must be deliminated by "". Descriptions can not have commas.
 
 The Ticker codes can have the Exchange added to them.  The separator can be either a period (.) or a colon (:).  If you wish you can have the extension remove the Exchange before matching with the Moneydance security accounts.
