@@ -15,7 +15,7 @@ The extensions available are:
 
 3. [Security Price/History Load](https://github.com/mrbray99/moneydanceproduction/wiki/Security-Price-and-History-Load) - loads security prices from a .csv file. There are two extensions. One aimed at loading current prices and one aimed at loading historical prices. Latest Builds 3036.
 
-4. [Security Transaction Load](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file. Latest Build 3036.
+4. [Security Transaction Load](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file. Latest Build 3200.
 
 5. [Budget Report](Budget-Report) - reports on budget verses actual with the ability to roll-up actuals into parent categories. Latest Build 3036.
 
