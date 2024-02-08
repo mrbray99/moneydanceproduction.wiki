@@ -11,7 +11,7 @@ In December 2022 Yahoo changed its web pages.  This caused this extension to sto
 
 You use this extension at your own risk.  I am not part of The Infinite Kind support and I am providing this extension for free.  Support is on an 'As Available' basis.
 
-## What does the extension do?##
+## What does the extension do?
 
 The extension downloads the current price for Securities and/or Exchange Rates.  It displays all of your securities that have holdings.  You can also choose to display securities that do not have holdings (include Zero Accounts) and/or currencies (Process Currencies). 
 
