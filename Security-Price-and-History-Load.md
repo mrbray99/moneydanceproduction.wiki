@@ -18,7 +18,7 @@ I suggest you load the file, click on any Currency prices and save those, then c
 
 These extensions are provided in a normal Moneydance extension file (.mxt)
 
-* Download the securitypriceload.mxt or securityhistoryload.mxt file from the \downloads folder in this repository.
+* Download the securitypriceload.mxt or securityhistoryload.mxt file from the [Downloads](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads) directory..
 * Use the Moneydance Extension->Manage Extensions->Add From File to add the extension
 
 
