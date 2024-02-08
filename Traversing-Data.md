@@ -73,7 +73,7 @@ eg.
              }
 ```
 
-This creates a list of accounts at the highest level by AccountType, i.e those below the RootAccount.
+This creates a list of accounts at the highest level by AccountType, i.e those below the Root Account.
 
 You can then take each of those accounts and repeat the process, e.g in the above diagram you loop through Account1, Account2 up to Accountn.  For Account1 it will give you a subaccount count of 2.
 
@@ -89,7 +89,7 @@ You can gain access to Budget data from the AccountBook:
 ```
 #!Java
 
-        	BudgetList lb = objAcctBook.getBudgets();
+        	BudgetList lb = acctBook.getBudgets();
         	List<Budget> listBudget = lb.getAllBudgets();
      		int lbc = listBudget.size();
      		if (lbc > 0) {
@@ -111,7 +111,7 @@ You access the data from the AccountBook:
 ```
 #!java
 
-        	AddressBook lab = objAcctBook.getAddresses();
+        	AddressBook lab = acctBook.getAddresses();
         	List<AddressBookEntry> listAddresses = lab.getAllEntries();
      		int labc = listAddresses.size();
      		if (labc > 0) {
@@ -136,7 +136,7 @@ The data is accessed via theAccountBook, it is held as an array of CurrencyType.
 
 ```
 #!java
-        	CurrencyTable lct = objAcctBook.getCurrencies();
+        	CurrencyTable lct = acctBook.getCurrencies();
          	List<CurrencyType> listCurr = lct.getAllCurrencies();
      		long lctc = lct.getCurrencyCount();
      		if (node.isLeaf()) {
@@ -163,7 +163,7 @@ The data is accessed via the AccountBook, it is held as a list of Reminder:
 ```
 #!java
 
-       	ReminderSet ls =objAcctBook.getReminders();
+       	ReminderSet ls =acctBook.getReminders();
         	List<Reminder> listRem = ls.getAllReminders();
         	long lsc = listRem.size();
      		if (lsc > 0) {
@@ -187,20 +187,20 @@ The data is accessed via the AccountBook, each type is held as a List of ReportS
 #!Java
 
         		// list memorized items
-        	ReportSpecManager lm = objAcctBook.getMemorizedItems();
-        	List<ReportSpec> lmgraphs = lm.getAllGraphs(); // use getMemorizedGraphs for sublist
-        	List<ReportSpec> lmreports = lm.getAllReports();// use getMemorizedReports for sublist
+        	ReportSpecManager lm = acctBook.getMemorizedItems();
+        	List<ReportSpec> graphs = lm.getAllGraphs(); // use getMemorizedGraphs for sublist
+        	List<ReportSpec> reports = lm.getAllReports();// use getMemorizedReports for sublist
         	/*
         	 * two types of memorized items, Graphs and Reports
         	 */
-        	int lmcgraphs = lmgraphs.size();
-        	int lmcreports = lmreports.size();
-     		if (lmcgraphs > 0) {
+        	int graphs = graphs.size();
+        	int reports = reports.size();
+     		if (graphs > 0) {
      			/*
      			 * add graphs to the tree
      			 */
-     			for (int i=0;i<lmcgraphs;i++) {
-     				if (lmgraphs.get(i).isMemorized()) {
+     			for (int i=0;i<graphs;i++) {
+     				if (graphs.get(i).isMemorized()) {
 	       				myNodeObject mynode = new myNodeObject (EXTRAS_MEMORIZED_GRAPH_ENTRY,lmgraphs.get(i).getName());
 	       				mynode.setobject(lmgraphs.get(i));
 	    	        	dataitem = new DefaultMutableTreeNode(mynode);
@@ -208,12 +208,12 @@ The data is accessed via the AccountBook, each type is held as a List of ReportS
      				}
      			}
      		}    		
-     		if (lmcreports > 0) {
+     		if (reports > 0) {
      			/*
      			 * add reports to the tree
      			 */
-     			for (int i=0;i<lmcreports;i++) {
-     				if (lmreports.get(i).isMemorized()) {
+     			for (int i=0;i<reports;i++) {
+     				if (reports.get(i).isMemorized()) {
 	       				myNodeObject mynode = new myNodeObject (EXTRAS_MEMORIZED_REPORT_ENTRY,lmreports.get(i).getName());
 	       				mynode.setobject(lmreports.get(i));
 	    	        	dataitem = new DefaultMutableTreeNode(mynode);
