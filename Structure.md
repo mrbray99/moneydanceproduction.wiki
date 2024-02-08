@@ -27,7 +27,7 @@ Moneydance utilises AWT and Swing.  It has already set up an Event Dispatch Thre
 
 Moneydance stores its data as serializations of the main data objects.  You gain access to the data via the API, not by reading a database.  Moneydance takes care of saving its data.
 
-The Object Model is described in this Wiki ([see](Moneydance Object Model))
+The Object Model is described in this Wiki ([see](Moneydance-Object-Model))
 
 If you wish to save data as part of your extension this will have to be done outside Moneydance.  You can, however, get hold of the directory where your data is held and place files in that directory.  One approach is to create one or more objects that reflect your data and serialize them into the separate file.
 
