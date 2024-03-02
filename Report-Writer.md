@@ -74,7 +74,7 @@ The Report Writer depends on 2 user folders to store data.
 
 This folder is used to store the all of the parameters, ie: the Data Filters, the Record Selection groups and the Report Definitions.
 
-### Data Output Folder###
+### Data Output Folder ###
 
 All output files are put in this directory.
 
