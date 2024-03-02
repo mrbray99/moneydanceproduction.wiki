@@ -1,10 +1,10 @@
 [Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>Report Writer
 
-Welcome to the wiki for the Moneydance Report Writer Extension. This extension is a general purpose data extractor and reporter for Moneydance.  It allows the user to extract data from a Moneydance file and output it to a Comma Separated Values file (.csv), an Excel Spreadsheet (.xlsx) or an h2 database.
+Welcome to the wiki for the Moneydance Report Writer Extension. This is the second release of this extension.  The main change in this release is the removal of the Jasper Reports interface. This is to help The Infinite Kind (TIK) move Moneydance to newer versions of the Java JRE and to support ARM based processors.
 
-In addition the user can run Jasper Reports templates against the h2 database. Jasper Reports is an Open Source general reporting tool available from Tibco JasperSoft.  More information can be found **[here](https://github.com/mrbray99/moneydanceproduction/wiki/Jasper%20Reports)**.
+This extension is a general purpose data extractor and reporter for Moneydance.  It allows the user to extract data from a Moneydance file and output it to a Comma Separated Values file (.csv), an Excel Spreadsheet (.xlsx) or an h2 database.
 
-The philosophy of this extension is to extract raw data.   It does not do any summarisation of data or grouping.  It is expected that all such work is done on the raw data outside of Moneydance.  For example JasperReport can summarise data and present it in a report.
+The philosophy of this extension is to extract raw data.   It does not do any summarisation of data or grouping.  It is expected that all such work is done on the raw data outside of Moneydance.  For example JasperReports can summarise data and present it in a report.
 
 The data that can be extracted is:
 
@@ -34,7 +34,6 @@ If the user specifies an Excel Spreadsheet as the output format a single file is
 
 If the user specifies an h2 Database as the output format an SQL table is created for each record type selected with the relevant fields.
 
-If the user selects a Jasper Report template as the output format an h2 Database is created as above.  The Jasper Report template that has been previously created using the JasperSoft Jasper Studio tool is compiled and run against the created h2 Database by this extension.  The output is then run into the Jasper Reports Viewer.
 
 ## Fields Output ##
 
@@ -65,11 +64,11 @@ The Report Writer should be in the list of extensions, click on Extensions and s
 
 When you run the Report Writer for the first time you will be presented with:
 
-![rwsetlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwsetlabel.jpg)
+![rw2setlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rw2setlabel.jpg)
 
 You need to configure the folders.
 
-The Report Writer depends on 3 user folders to store data.
+The Report Writer depends on 2 user folders to store data.
 
 ### Parameters Folder ###
 
@@ -79,15 +78,9 @@ This folder is used to store the all of the parameters, ie: the Data Filters, th
 
 All output files are put in this directory.
 
-### Report Template Folder ###
+Either enter the relevant folders (1) and (3) or use the buttons (2) or (4) to open a File Selection window.
 
-This folder is used to store the JasperReports templates. If you are using JasperReports you should store the generated Templates in this folder.
-
-Either enter the relevant folders (1), (3), (5) or use the buttons (2), (4), (6) to open a File Selection window.
-
-To help you with understanding the extension there are a number of sample Filters, Selection Groups and Reports available along with a few Jasper Report Templates. These can be downloaded by clicking on button (7).  The files will be copied to the relevant directories.
-
-When you click on button (8) the two files required for Jasper Reports (Moneydance.xml and moneydance.mv.db) will be created. These are used by Jasper Studio.
+To help you with understanding the extension there are a number of sample Filters, Selection Groups and Reports available along with a few Jasper Report Templates. These can be downloaded by clicking on button (5).  The files will be copied to the relevant directories.
 
 ** Note: ** You can edit these settings at any time by clicking on the Edit Settings button.
 
