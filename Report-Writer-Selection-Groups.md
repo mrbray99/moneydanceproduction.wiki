@@ -35,7 +35,6 @@ Check Box (4) indicates if the Account records should include the security recor
 Please refer to the following pages for more information about Report Writer:
 
 * **[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)**
-* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Templates)**
 * **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filters)**
 * **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20Parameters)**
 * **[Reports](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Reports)**
