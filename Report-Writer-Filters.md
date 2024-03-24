@@ -120,7 +120,7 @@ Report Writer will output 1 record for each Investment transaction.  It will con
 
 ### Specifying Filters ###
 
-Filters are specified in 'Data Filter Parameters'. More details can be found ** [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20 Writer%20Filter%20Parameters) **
+Filters are specified in 'Data Filter Parameters'. More details can be found ** [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20Parameters) **
 
 Please refer to the following pages for more information about Report Writer:
 
