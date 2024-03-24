@@ -1,6 +1,6 @@
 [Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>Report Writer
 
-Welcome to the wiki for the Moneydance Report Writer Extension. This is the second release of this extension.  The main change in this release is the removal of the Jasper Reports interface. This is to help The Infinite Kind (TIK) move Moneydance to newer versions of the Java JRE and to support ARM based processors.
+Welcome to the wiki for the Moneydance Report Writer Extension. This is the second release of this extension.  The main changes in this release are the removal of the Jasper Reports interface and the removal of JavaFX as the UI model. This is to help The Infinite Kind (TIK) move Moneydance to newer versions of the Java JRE and to support ARM based processors.
 
 This extension is a general purpose data extractor and reporter for Moneydance.  It allows the user to extract data from a Moneydance file and output it to a Comma Separated Values file (.csv), an Excel Spreadsheet (.xlsx) or an h2 database.
 
