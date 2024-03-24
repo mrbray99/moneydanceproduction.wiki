@@ -90,13 +90,11 @@ The Main screen for Report Writer looks like this:
 
 ![rwmainlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwmainlabel.jpg)
 
-Screen (1) is a list of JasperReports templates in the Report Directory.
+Screen (1) is a list of Data Selection Groups that you have created in the Data Directory.
 
 Screen (2) is a list of Data Filter Parameters that you have created in the Data Directory.
 
-Screen (3) is a list of Data Selection Groups that you have created in the Data Directory.
-
-Screen (4) is a list of Records that you have created in the Report Directory.
+Screen (3) is a list of Records that you have created in the Report Directory.
 
 Use button (5) to exit the extension, button (6) to modify the directories and download the samples.  Button (7) shows the help dialog which gives you access to this Wiki and allows you to change the debug messaging when directed by support.
 
@@ -146,7 +144,6 @@ For example, you can create a Data Filter Parameters entry that just has from an
 
 How to use the Report Writer User Interface is described on the following pages:
 
-* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Templates)**
 * **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Filters)**
 * **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Filter-Parameters)**
 * **[Data Selection Groups](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Selection-Groups)**
