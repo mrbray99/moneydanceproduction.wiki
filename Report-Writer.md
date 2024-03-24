@@ -130,17 +130,17 @@ In most cases Report Writer uses Icons on it buttons rather than words.  The mai
 
 # Using Report Writer 
 
-To use Report Writer you need to create a Data Selection Parameter entry, a Data Selection Group and a Reports entry. If you wish to use Jasper Reports you also need to create a Jasper Report template.  The following diagram shows how this works:
+To use Report Writer you need to create a Data Selection Parameter entry, a Data Selection Group and a Reports entry.  The following diagram shows how this works:
 
 ![rwflow.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/rwflow.jpg)
 
 The Data Selection Groups determine which Moneydance records will be output.  The Data Filter Parameters determine which of the selected records are output by applying a set of filters.  Finally the Reports bring this all together by selecting the Data Selection Group and the Data Filter Parameter entry to use for a report/output file.  Finally you specify what type of output you want, i.e. whether it is a comma separated values file, an Excel spreadsheet or an h2 database.
 
-You can also specify that you wish to run Jasper Reports against the data by selecting a Jasper Report Template.  If you do this the data is output is written to an h2 database and then Jasper Reports is run against that data using the selected template.  The report is displayed.
-
 You can reuse Data Selection Parameter entries and Data Selection Group entries with several Reports entries.
 
-For example, you can create a Data Filter Parameters entry that just has from and to dates, a Data Selection Group entry that selects all records and three separate Reports entries, one that outputs to .csv file, one that outputs to a Spreadsheet and one to a database. Report Writer can be used without JasperReports.
+For example, you can create a Data Filter Parameters entry that just has from and to dates, a Data Selection Group entry that selects all records and three separate Reports entries, one that outputs to .csv file, one that outputs to a Spreadsheet and one to a database. 
+
+Though the generating of Jasper Reports has been removed from this version of Report Writer you can still use Jasper Reports on the database;
 
 How to use the Report Writer User Interface is described on the following pages:
 
