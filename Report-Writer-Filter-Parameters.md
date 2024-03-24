@@ -51,7 +51,6 @@ To select all of the entries click on 'Select All', to deselect all click on 'De
 Please refer to the following pages for more information about Report Writer:
 
 * **[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)**
-* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Templates)**
 * **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filters)**
 * **[Data Selection Groups](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Selection%20Groups)**
 * **[Reports](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Reports)**
