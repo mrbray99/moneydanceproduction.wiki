@@ -32,12 +32,6 @@ Click on button (13) to save the data and exit, button (14) to cancel and discar
 
 Lastly, to actually run the report select the entry on the main screen and click on button (4).
 
-** Note ** This screen changes slightly depending on which output type is chosen.  The screen above is for 'View Jasper Report'.  The changes are as follows:
-
-1. Create Database : the Report Template field is disabled and shows 'Create Database'
-2. Create Spreadsheet : the Report Template field is disabled and shows 'Create Spreadsheet'
-3. Create CSV : the Report Template field is disabled and shows 'Create CSV File' and 2 new fields.  Field 1 allows you to select which delimiter and field 2 (Target Excel) if this is checked the output file has the text 'sep=' followed by the chosen delimiter if it is not comma(,).  This is used by Excel when opening the file.
-
 Please refer to the following pages for more information about Report Writer:
 
 * **[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)**
