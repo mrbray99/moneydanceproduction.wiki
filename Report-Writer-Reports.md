@@ -20,7 +20,7 @@ You then need to select what type of output you want:
 * Create Spreadsheet (3) creates Microsoft Excel Spreadsheet with an extension of xlsx.
 * Create .CSV File(4) creates a separate file for each record, each file will be named as defined (7,8, 9 and 10) plus a short record name and the extension .csv (for example outputfileacct.csv)
 
-If you choose 'Create CSV file' you will also be able to select the delimiter to use (5). If the output file is going to be read by Excel tick box (6), this will add a sep=x where is the selected delimiter.  If the deliviter is a comma (,) this is not added.
+If you choose 'Create CSV file' you will also be able to select the delimiter to use (5). If the output file is going to be read by Excel tick box (6), this will add a 'sep=x' where 'x' is the selected delimiter.  If the delimiter is a comma (,) this is not added.
 
 The next set of fields define the output file.  You can enter a name (7) or choose to have the extension generate a name(8).  This will be called 'ReportWriteryyyy-MM-ddHHmmss' where yyyy is the year, MM the month, dd the day, HH the hour, mm the minutes and ss the seconds.
 
