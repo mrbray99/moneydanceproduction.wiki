@@ -15,7 +15,9 @@ The user can create a set of filters that determine which data is extracted.  Th
 * Securities
 * Investment transfer types
 
-A 'From date' and 'To date' must be entered though none of the other filters need to be entered.  If not entered all records will be extracted within the date range entered.  **Note:** not all records have dates and therefore the date filter will not apply. See  ** [Selecting Records](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20by%20Record) ** to see which filters apply to which records.
+All filters are optional.  If you do not enter any filters all records determined by the Selection Group will be extracted. 
+
+Typically  'From date' and 'To date' are entered though none of the other filters need to be entered.  If no other filters are entered  all records will be extracted within the date range entered.  **Note:** not all records have dates and therefore the date filter will  apply. See  ** [Selecting Records](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20by%20Record) ** to see which filters apply to which records.
 
 If filters are entered each record to be extracted will be tested against each filter and if valid the record is extracted.  If any of the filters are invalid then the record is not extracted.
 
