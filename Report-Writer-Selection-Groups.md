@@ -24,9 +24,9 @@ If you wish to limit the fields output click on the Fields button (3) next to th
 
 The names of the fields (7) should correspond to the various field names used within Moneydance. A complete list of fields is available [here](https://github.com/mrbray99/moneydanceproduction/wiki/Report-Writer-Fields).
 
-To select a field click on the checkbox (8). If you wish to select all fields click on (9).
+To select a field click on the checkbox (8). If you wish to select/deselect all fields click on (9) or use buttons (11) or (12)
 
-When all fields have been selected click on button (10).  Button (11) will cancel an update.
+When all fields have been selected click on button (10).  Button (13) will cancel an update.
 
 When you have finished defining the group click on button (5).
 
