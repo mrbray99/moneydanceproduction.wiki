@@ -16,18 +16,17 @@ You must select a name (1), if the name already exists you will be asked if you 
 
 You then need to select what type of output you want:
 
-* View Jasper Report (2) outputs all of the selected data to an h2 database and then uses it as input to the selected Jasper Template (10)
-* Create Database (3) as with View Jasper Report but it does not run Jasper
-* Create Spreadsheet (4) creates Microsoft Excel Spreadsheet with an extension of xlsx.
-* Create .CSV File(5) creates a separate file for each record, each file will be named as defined (6,7,8 and 9) plus a short record name and the extension .csv (for example outputfileacct.csv)
+* Create Database (2) as with View Jasper Report but it does not run Jasper
+* Create Spreadsheet (3) creates Microsoft Excel Spreadsheet with an extension of xlsx.
+* Create .CSV File(4) creates a separate file for each record, each file will be named as defined (7,8, 9 and 10) plus a short record name and the extension .csv (for example outputfileacct.csv)
 
-The next set of fields define the output file.  You can enter a name (6) or choose to have the extension generate a name(7).  This will be called 'ReportWriteryyyy-MM-ddHHmmss' where yyyy is the year, MM the month, dd the day, HH the hour, mm the minutes and ss the seconds.
+If you choose 'Create CSV file' you will also be able to select the delimiter to use (5). If the output file is going to be read by Excel tick box (6), this will add a sep=x where is the selected delimiter.  If the deliviter is a comma (,) this is not added.
 
-If you donot generate the name (7) and the file already exists you can choose to overwrite it by clicking on (8), alternatively you can add the Date Stamp (9) which will append the date stamp (as above) to the file name.  ** note ** if you select Generate (7) and Add Date Stamp (9) you will get the date stamp twice in the name.
+The next set of fields define the output file.  You can enter a name (7) or choose to have the extension generate a name(8).  This will be called 'ReportWriteryyyy-MM-ddHHmmss' where yyyy is the year, MM the month, dd the day, HH the hour, mm the minutes and ss the seconds.
 
-The next line (10) changes depending on which output type you choose.  If you choose 'View Jasper Report'  you must select the Jasper Report template to use. These are listed on the top left of the main screen.  If you choose Create Database (3) this changes to Create Database.  If you choose Create Spreadsheet (4) it changes to Create Spreadsheet and if you choose Create .CSV File (5) it changes to Create CSV File and an extra field is displayed which allows you to choose the delimiter for the output file.  It defaults to comma (,).
+If you donot generate the name (8) and the file already exists you can choose to overwrite it by clicking on (9), alternatively you can add the Date Stamp (10) which will append the date stamp (as above) to the file name.  ** note ** if you select Generate (8) and Add Date Stamp (10) you will get the date stamp twice in the name.
 
-Once you have defined the output you need to select a Data Selection Group (11) and a Data Filter Parameters (12) record.
+Next you need to select a Data Selection Group (11) and a Data Filter Parameters (12) record.
 
 Click on button (13) to save the data and exit, button (14) to cancel and discard the data.
 
@@ -42,7 +41,6 @@ Lastly, to actually run the report select the entry on the main screen and click
 Please refer to the following pages for more information about Report Writer:
 
 * **[Report Writer](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer)**
-* **[Report Templates](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Templates)**
 * **[Data Filters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filters)**
 * **[Data Filter Parameters](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Filter%20Parameters)**
 * **[Data Selection Groups](https://github.com/mrbray99/moneydanceproduction/wiki/Report%20Writer%20Selection%20Groups)**
