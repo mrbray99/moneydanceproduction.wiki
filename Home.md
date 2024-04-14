@@ -14,9 +14,19 @@ The Wiki/site is split into a number of different areas:
 2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://github.com/mrbray99/moneydanceproduction/wiki/Extensions))
 
 ### Update History ###
+Build 3207 - 14/4/2024 - not verified by TIK
+
+* Report Writer - removed use of JavaFX and running of Jasper Reports
+
+Build 3206 - 14/4/2024 - not verified by TIK
+
+* All extensions - Change help location to git hub
+* Security Transaction Load - added units field and added buy and sell transaction types
+
 Build 3205 - 21/11/2023 - verified by TIK
 
 * Report Writer - changes required to support MD Build 5007 onwards
+* QIF Loader - remove transaction screens, loads transactions switching values automatically
 
 Build 3204 -29/10/2023 - verified by TIK
 
