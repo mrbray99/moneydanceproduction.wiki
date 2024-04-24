@@ -44,7 +44,7 @@ In this case Quote Loader will look up the price for AAPL but save that price to
 
 When you start the extension you will see a screen similar to this:
 
-![quoteload3200mainlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images//3229188288-quoteload3200mainlabel.jpg)
+![quoteload3200mainlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteload3200mainlabel.jpg)
 
 Quote Loader has three sets of information:
 
