@@ -7,7 +7,11 @@ This help text will help you make the best use of the extension, however, if you
 
 **Please note: This extension uses 'screen scraping' to capture the prices, i.e it mimics a user and copies the price from the web page.  The two sources, FT.com and Yahoo.com provide the prices for free as long as you are using the data for your own personal use.  Should they change their policies this extension may stop working.  Please do not use the data obtained from this extension for commercial gain.**
 
-In December 2022 Yahoo changed its web pages.  This caused this extension to stop working with Yahoo sources.  This was fixed, however, the Yahoo source does not give a Trade Date for the price.  This led to the development of the Yahoo + TD source which does have the trade date.  **This source uses an unsupported API of Yahoo.  Be warned it could be removed at any time.** In fact in 2023 Yahoo changed the API and kept on changing it.  Therefore the Source Yahoo+TD now uses the first line of the Yahoo History page.
+In December 2022 Yahoo changed its web pages.  This caused this extension to stop working with Yahoo sources.  This was fixed, however, the Yahoo source does not give a Trade Date for the price.  This led to the development of the Yahoo + TD source which does have the trade date.  **This source uses an unsupported API of Yahoo.  Be warned it could be removed at any time.** In fact in 2023 Yahoo changed the API and kept on changing it.  I introduced the source Yahoo+TD to help with this.
+
+In April 2024 Yahoo changed its web page again invalidating Quote Loader again.  Build 3209 has been released to overcome this.  
+
+**Please do not abuse this service.  Yahoo might disable our access again if they detect over use of their web pages.**
 
 You use this extension at your own risk.  I am not part of The Infinite Kind support and I am providing this extension for free.  Support is on an 'As Available' basis.
 
