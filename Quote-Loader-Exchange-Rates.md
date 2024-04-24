@@ -1,6 +1,6 @@
 [Home](https://github.com/mrbray99/moneydanceproduction/wiki/Home)>[Extensions](https://github.com/mrbray99/moneydanceproduction/wiki/Extensions)>[Quote Loader](https://github.com/mrbray99/moneydanceproduction/wiki/New-Quote-Loader)>Exchange Rates
 
-## The Exchange Rates Table##
+## The Exchange Rates Table ##
 
 The Exchange Rates Table looks like this:
 
