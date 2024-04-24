@@ -14,12 +14,9 @@ Select which source you wish to use for the Rate by clicking on the Source (2) a
 
 * FT - retrieves the current price from the Financial Times
 * Yahoo - retrieves the current price from Yahoo Finance (note 2)
-* Yahoo+TD - retrieves the current price  from Yahoo Finance (note 2)
 * Yahoo HD - retrieves the current price and any missing prices since the last run from Yahoo Finance (note 1)
 
 **Note 1** - If you have selected 'Retrieved Missed Prices' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)) Quote Loader will retrieve all prices available since the Price Date (4).
-
-**Note 2** - In December, 2022 Yahoo changed their web site and the Trade Date was no longer available.  The source Yahoo sets the Trade Date to the current date.  A new Source called Yahoo+TD was added, this does retrieve the Trade Date, however, it uses an unofficial call which maybe stopped by Yahoo. This source was removed in April 2024.
 
 You can set every line by Right Clicking the Header for the Source column.  You will see a menu like this:
 
