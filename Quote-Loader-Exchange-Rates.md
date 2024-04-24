@@ -23,7 +23,7 @@ Select which source you wish to use for the Rate by clicking on the Source (2) a
 
 You can set every line by Right Clicking the Header for the Source column.  You will see a menu like this:
 
-![quoteloadsourcerightexch.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadsourcerightexch.jpg)
+![quoteloadsourcerightexch.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadsourcerightexch2.jpg)
 
 You can set all lines to the same source by selecting the appropriate line.
 
