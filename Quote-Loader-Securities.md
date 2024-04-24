@@ -16,7 +16,7 @@ Quote Loader retrieves prices from the various sources using the Ticker.  This i
 
 If the Alt Ticker and Exch Mod fields are empty the Ticker is used on its own.  
 
-The Alt Ticker field is there so you can override the Ticker. See line 2 in the image above, the Ticker for Artemis (ANZ) is overridden by AAPL.  There are two Alt Tickers, one for Finance Times sources (FT and FT HD) and one for Yahoo Finance sources (Yahoo, Yahoo HD and Yahoo+TD).  If you set the Alt Ticker when the source is FT it will also set the Alt Ticker for FT HD.  The same happens with the Yahoo sources.
+The Alt Ticker field is there so you can override the Ticker. See line 2 in the image above, the Ticker for Artemis (ANZ) is overridden by AAPL.  There are two Alt Tickers, one for Finance Times sources (FT and FT HD) and one for Yahoo Finance sources (Yahoo and Yahoo HD).  If you set the Alt Ticker when the source is FT it will also set the Alt Ticker for FT HD.  The same happens with the Yahoo sources.
 
 **Note:** If the source is set to 'Do not load' you can not enter an Alt Ticker.
 
@@ -45,12 +45,11 @@ There are 5 different sources to select from. The are from two web sites: The Fi
 * FT - retrieves the current price from the Financial Times
 * FT HD - retrieves the current price and any missing prices since the last run from the Financial Times (note 1)
 * Yahoo - retrieves the current price from Yahoo Finance (note 2)
-* Yahoo+TD - retrieves the current price  from Yahoo Finance (note 2)
 * Yahoo HD - retrieves the current price and any missing prices since the last run from Yahoo Finance (note 1)
 
 **Note 1** - If you have selected 'Retrieved Missed Prices' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)) Quote Loader will retrieve all prices available since the Price Date (8).
 
-**Note 2** - In December, 2022 Yahoo changed their web site and the Trade Date was no longer available.  The source Yahoo sets the Trade Date to the current date.  A new Source called Yahoo+TD was added, this does retrieve the Trade Date, however, it uses an unofficial call which maybe stopped by Yahoo.
+**Note 2** - In December, 2022 Yahoo changed their web site and the Trade Date was no longer available.  The source Yahoo sets the Trade Date to the current date.  A new Source called Yahoo+TD was added, this does retrieve the Trade Date, however, it uses an unofficial call which maybe stopped by Yahoo. This was removed in April 2024.  If you use Yahoo+TD it will be replaced with Yahoo.
 
 You can set every line by Right Clicking the Header for the Source column.  You will see a menu like this:
 
