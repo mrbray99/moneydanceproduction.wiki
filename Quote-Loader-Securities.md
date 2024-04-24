@@ -53,7 +53,7 @@ There are 5 different sources to select from. The are from two web sites: The Fi
 
 You can set every line by Right Clicking the Header for the Source column.  You will see a menu like this:
 
-![quoteloadsourceright4.JPG.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadsourceright4.JPG.jpg)
+![quoteloadsourceright4.JPG.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadsourceright3.JPG.jpg)
 
 You can set all lines to the same source by selecting the appropriate line.
 
