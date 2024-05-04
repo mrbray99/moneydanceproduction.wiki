@@ -12,7 +12,7 @@ The extension loads a .csv file containing miscellaneous transactions such as di
 
 The extension is provided in a normal Moneydance extension file (.mxt)
 
-* Download the loadsectrans.mxt file from the \dist folder in this repository by clicking  [here](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads)
+* Download the loadsectrans.mxt file from the \downloads folder in this repository by clicking  [here](https://github.com/mrbray99/moneydanceproduction/tree/main/downloads)
 * Use the Moneydance Extension->Manage Extensions->Add From File to add the extension
  
 
