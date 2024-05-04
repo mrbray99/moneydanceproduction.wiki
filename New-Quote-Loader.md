@@ -7,6 +7,9 @@ This help text will help you make the best use of the extension, however, if you
 
 **Please note: This extension uses 'screen scraping' to capture the prices, i.e it mimics a user and copies the price from the web page.  The two sources, FT.com and Yahoo.com provide the prices for free as long as you are using the data for your own personal use.  Should they change their policies this extension may stop working.  Please do not use the data obtained from this extension for commercial gain.**
 
+**WARNING: SINCE THE RELEASE OF BUILD 3209 YAHOO HAS PUT A THROTTLE ON THEIR WEB SITE.  IF YOU PERFORM MORE THAN ABOUT 50 CALLS IN A MINUTE TO GET QUOTES THEN YAHOO WILL STOP RESPONDING. TO HELP OVERCOME THIS QUOTE LOADER WILL PUT A 2 SECOND WAIT IN FRONT OF EVERY QUOTE IF THE TOTAL NUMBER OF SECURITIES WITH A SOURCE OF YAHOO OR YAHOOHD IS GREATER THAN 50.  ALSO, REPEATEDLY PRESSING THE 'GET PRICES' BUTTON WILL CAUSE YAHOO TO STOP RESPONDING.  THEY HAVE ALSO PUT A LIMIT ON THE NUMBER OF REQUESTS PER HOUR AND PER DAY.**
+
+
 In December 2022 Yahoo changed its web pages.  This caused this extension to stop working with Yahoo sources.  This was fixed, however, the Yahoo source does not give a Trade Date for the price.  This led to the development of the Yahoo + TD source which does have the trade date.  **This source uses an unsupported API of Yahoo.  Be warned it could be removed at any time.** In fact in 2023 Yahoo changed the API and kept on changing it.  Therefore the Source Yahoo+TD now uses the first line of the Yahoo History page.
 
 You use this extension at your own risk.  I am not part of The Infinite Kind support and I am providing this extension for free.  Support is on an 'As Available' basis.
