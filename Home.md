@@ -14,6 +14,10 @@ The Wiki/site is split into a number of different areas:
 2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://github.com/mrbray99/moneydanceproduction/wiki/Extensions))
 
 ### Update History ###
+Build 321008 - 11/5/2024 - verified by TIK
+
+* Quote Loader - added throttle to YahooHD and Yahoo sources to try and get more than 60 quotes.
+
 Build 3209 - 26/4/2024 - verified by TIK
 
 * Quote Loader - updated Yahoo and YahooHD sources to accommodate changes to Yahoo web site. Removed source Yahoo+TD
