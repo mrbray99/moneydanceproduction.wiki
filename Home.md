@@ -4,7 +4,7 @@ Introduction
 
 This Wiki has been created to pass on information, code and opinions.  I hope you find it useful.
 
-The Infinite Kind developer, Sean Reilly, makes changes to Moneydance on a regular basis, adding and altering features. He also sometimes depreciates some of existing APIs.  This can introduce errors into my code which means existing extensions will not work with newer builds until I release a new version of the extension.  It is possible that changes I make will stop an extension working with older builds of Moneydance.  This is yet to happen but be warned it could.
+The Infinite Kind developer, Sean Reilly, makes changes to Moneydance on a regular basis, adding and altering features. He also sometimes depreciates some of existing APIs.  This can introduce errors into my code which means existing extensions will not work with newer builds until I release a new version of the extension.  It is possible that changes I make will stop an extension working with older builds of Moneydance.  The latest changes invalidated Quote Loader for MD 2020 and MD 2021.  I have made versions available in the OldExternsions Directory(https://github.com/mrbray99/moneydanceproduction/tree/main/OldExtensions).
 
 **Please note that the extensions (except Quote Loader (securityquoteload.mxt) in the download are unsigned. Once TIK verifies them I will upload them to the downloads area and remove this note.**
 
@@ -14,6 +14,14 @@ The Wiki/site is split into a number of different areas:
 2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://github.com/mrbray99/moneydanceproduction/wiki/Extensions))
 
 ### Update History ###
+Build 320821 - 06/07/2024 not verified by TIK
+
+* Quote Loader built for MD2020 in OldExtensions(https://github.com/mrbray99/moneydanceproduction/tree/main/OldExtensions)
+
+Build 320820 - 30/6/2024 -verified by TIK
+
+* Quote Loader - recompiled for MD 2020 and MD 2021.  Note: this was incorrectly compiled against the wrong version of Java.  Use build 320821 from downloads.
+
 Build 321008 - 11/5/2024 - verified by TIK
 
 * Quote Loader - added throttle to YahooHD and Yahoo sources to try and get more than 60 quotes.
