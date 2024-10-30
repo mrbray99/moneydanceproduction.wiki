@@ -14,6 +14,20 @@ The Wiki/site is split into a number of different areas:
 2. Extensions for Moneydance developed by Mike Bray (see [Extensions](http://github.com/mrbray99/moneydanceproduction/wiki/Extensions))
 
 ### Update History ###
+
+Build 321402 - 30/10/24 verified by TIK
+
+* Quote Loader - corrected error with currency download for Yahoo for base currency USD
+* Security Quote Load - added description to generated transaction
+
+Build 321301 - 24/10/24 verified by TIK
+
+* Quote Loader - corrected source YahooHD to cope with change to web page, removed spurious error line
+
+Build 321100 - 03/10/2024 verified by TIK
+
+* Quote Loader - updated selection criteria for securities, remembered table sort choice
+
 Build 320821 - 06/07/2024 not verified by TIK
 
 * Quote Loader built for MD2020 in OldExtensions(https://github.com/mrbray99/moneydanceproduction/tree/main/OldExtensions)
