@@ -89,6 +89,10 @@ Quote Loader writes messages to the Moneydance console log to help with tracking
 
 ** Note:** Detailed messages fill up the console log very quickly so only use this if asked by Support and turn them off afterwards.
 
+* API Key for Alpha Vantage (15)
+
+If you want to use Alpha Vantage as a source then you must obtain an API key from then.  Quote Loader will not allow you to use Alpha Vantage without a key in this field.
+
 ## Buttons ##
 
 ** Remember ** You must save the parameters by clicking on Save Parameters (15).  You can also Cancel all changes (16)
