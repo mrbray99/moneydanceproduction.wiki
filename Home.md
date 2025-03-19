@@ -15,10 +15,14 @@ The Wiki/site is split into a number of different areas:
 
 ### Update History ###
 
+Build 321600 - 19/03/25 not verified by TIK
+
+* Quote Loader - internal restructure to avoid lock ups. Added Alpha Vantage as a source
+
 Build 321402 - 30/10/24 verified by TIK
 
 * Quote Loader - corrected error with currency download for Yahoo for base currency USD
-* Security Quote Load - added description to generated transaction
+* Security Price Load - added description to generated transaction
 
 Build 321301 - 24/10/24 verified by TIK
 
