@@ -95,4 +95,4 @@ If you want to use Alpha Vantage as a source then you must obtain an API key fro
 
 ## Buttons ##
 
-** Remember ** You must save the parameters by clicking on Save Parameters (15).  You can also Cancel all changes (16)
+** Remember ** You must save the parameters by clicking on Save Parameters (16).  You can also Cancel all changes (17)
