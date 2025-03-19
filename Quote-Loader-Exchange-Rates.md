@@ -14,8 +14,8 @@ Select which source you wish to use for the Rate by clicking on the Source (2) a
 
 * FT - retrieves the current price from the Financial Times
 * Yahoo - retrieves the current price from Yahoo Finance (note 2)
-* Yahoo HD - retrieves the current price and any missing prices since the last run from Yahoo Finance (note 1)
-* Alpha Vantage
+* Yahoo HD - retrieves the current price and any missing prices from Yahoo Finance (note 1)
+* Alpha Vantage - retrieves the current price and any missing prices from Alpha Vantage
 
 **Note 1** - If you have selected 'Retrieved Missed Prices' on the Parameters tab ([see](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Parameters)) Quote Loader will retrieve all prices available since the Price Date (4).
 
