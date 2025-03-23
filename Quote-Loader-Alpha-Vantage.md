@@ -21,4 +21,6 @@ Alpha Vantage is aimed at the US market, however, it does support a small number
 * China - Shenzhen: SHZ
 * India - BSE: BSE
 
-Alpha Vantage does not return the currency of the stock, you must set the Moneydance Security currency to the appropriate currency.  This precludes the use of the Pseudo Currencies (GBX, GBp etc) as these are not valid Moneydance currencies.
+Alpha Vantage does not return the currency of the stock. If you use an Exchange then Quote Loader will use the currency of the Exchange.  If no Exchange is used Quote Loader will use the currency of the Security.
+
+For users who wish to use Alpha Vantage for London securities in Sterling Pence there is a new Exchange called LONX which has a currency of GPX the pseudo currency for pence.
