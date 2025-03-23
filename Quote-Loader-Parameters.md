@@ -17,7 +17,7 @@ The parameters in the Blue box control what is included in your tables, how they
 
 The screen looks like this :
 
-![quoteloadparmlowerlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadparmlowerlabel2.jpg)
+![quoteloadparmlowerlabel.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadparmlowerlabel.jpg)
 
 The screen is split up into 4 areas.
 
