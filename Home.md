@@ -15,7 +15,7 @@ The Wiki/site is split into a number of different areas:
 
 ### Update History ###
 
-Build 321600 - 19/03/25 not verified by TIK
+Build 321605 - 23/03/25 not verified by TIK
 
 * Quote Loader - internal restructure to avoid lock ups. Added Alpha Vantage as a source
 
