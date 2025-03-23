@@ -7,7 +7,7 @@ The Parameters screen shows the various options available within Quote Loader.  
 
 The screen looks like this:
 
-![quoteloadparmtypes.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloadparamsauto2.jpg)
+![quoteloadparmtypes.jpg](https://github.com/mrbray99/moneydanceproduction/blob/main/Images/quoteloader321605paramsemptyboxes.jpg)
 
 Automatic Running and the various parameters are described in [Automatic Running](https://github.com/mrbray99/moneydanceproduction/wiki/Quote-Loader-Automatic-Running).
 
