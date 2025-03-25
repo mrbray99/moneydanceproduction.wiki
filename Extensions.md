@@ -17,7 +17,7 @@ The extensions available are:
 
 4. [Security Transaction Load](Security-Transaction-Load) - loads transactions from investment and security accounts using a .csv file. Latest Build 3206.
 
-5. [Budget Report](Budget-Report) - reports on budget verses actual with the ability to roll-up actuals into parent categories. Latest Build 3026.
+5. [Budget Report](Budget-Report) - reports on budget verses actual with the ability to roll-up actuals into parent categories. Latest Build 3206.
 
 6. [Reporting](Reporting) - a generic utility that is used for all reports
 
