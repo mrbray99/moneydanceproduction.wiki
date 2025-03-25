@@ -7,7 +7,7 @@ This help text will help you make the best use of the extension, however, if you
 
 **Please note: This extension uses 'screen scraping' to capture the prices, i.e it mimics a user and copies the price from the web page.  The two sources, FT.com and Yahoo.com provide the prices for free as long as you are using the data for your own personal use. Should they change their policies this extension may stop working.  Please do not use the data obtained from this extension for commercial gain.**
 
-** The AlphaVantage source provides a restricted number of quotes for each day.  Quote Loader will display a message should you exceed your quota.  You can purchase a premium licence from AlphaVantage.  Once the licence key is installed Quote Loader will retrieve quotes up to your purchased limit.**
+**The AlphaVantage source provides a restricted number of quotes for each day.  Quote Loader will display a message should you exceed your quota.  You can purchase a premium licence from AlphaVantage.  Once the licence key is installed Quote Loader will retrieve quotes up to your purchased limit.**
 
 You use this extension at your own risk.  I am not part of The Infinite Kind support and I am providing this extension for free.  Support is on an 'As Available' basis.
 
