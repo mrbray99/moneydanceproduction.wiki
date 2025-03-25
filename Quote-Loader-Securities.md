@@ -16,7 +16,7 @@ Quote Loader retrieves prices from the various sources using the Ticker.  This i
 
 If the Alt Ticker and Exch Mod fields are empty the Ticker is used on its own.  
 
-The Alt Ticker field is there so you can override the Ticker. See line 2 in the image above, the Ticker for Artemis (ANZ) is overridden by AAPL.  There are two Alt Tickers, one for Finance Times sources (FT and FT HD) and one for Yahoo Finance sources (Yahoo and Yahoo HD).  If you set the Alt Ticker when the source is FT it will also set the Alt Ticker for FT HD.  The same happens with the Yahoo sources.
+The Alt Ticker field is there so you can override the Ticker. See line 2 in the image above, the Ticker for Artemis (ANZ) is overridden by AAPL.  There are Alt Tickers for each source (Finance Times sources (FT and FT HD), Yahoo Finance sources (Yahoo and Yahoo HD) and AlphaVantage HD source.  If you set the Alt Ticker when the source is FT it will also set the Alt Ticker for FT HD.  The same happens with the Yahoo sources.
 
 **Note:** If the source is set to 'Do not load' you can not enter an Alt Ticker.
 
