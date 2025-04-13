@@ -38,7 +38,7 @@ To debug your extension create a Run Configuration.
 -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -Xmx2048m
 ```
 5. Set the Working directory to you project directory
-6. Add an 'Include' entry in the Modify Classpath that points at your Moneydance installation moneydance.jar (e.g. C:\Program Files\Moneydance\lib\moneydance.jar)
+6. Add an 'Include' entry in the Modify Classpath that points at your Moneydance installation moneydance.jar (e.g. C:\Program Files\Moneydance\lib\moneydance.jar), **Note** If you have moneydance-dev.jar in your classpath you need to add an 'Exclude' for this file so when Idea is searching for the Class Moneydance it loads the full version in moneydance.jar.
 7. Set breakpoints as normal and use the Debug icon at top of screen or menu Run/Debug.
 
 
