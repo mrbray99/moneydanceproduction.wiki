@@ -4,7 +4,7 @@ Introduction
 
 This Wiki has been created to pass on information, code and opinions.  I hope you find it useful.
 
- **In May, 2025 I announced that I will retire from updating my extensions.  After over 10 years of providing support I have grown weary of the constant battle with Yahoo and the expectations of some users to have instant response to errors not caused by my code.  Since then Stuart B has taken on a some support of these extensions, but mainly in the security price area, i.e. SecurityPriceLoad, SecurityHistoryLoad and Quote Loader.  This is temporary, not a long term commitment.**
+ **In May, 2025 I announced that I will retire from updating my extensions.  After over 10 years of providing support I have grown weary of the constant battle with Yahoo and the expectations of some users to have instant response to errors not caused by my code.  Since then Stuart B has taken on a some support of these extensions, but mainly in the security price area, i.e. SecurityPriceLoad, SecurityHistoryLoad and Quote Loader.  This is temporary, not a long term commitment. THANK YOU STUART.**
 
  **Sean Reilly of TIK has made it clear that the extension Quote & Exchange Rates should be used for downloading prices and Quote Loader should be allowed to die naturally.**
 
