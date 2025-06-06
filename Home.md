@@ -4,18 +4,16 @@ Introduction
 
 This Wiki has been created to pass on information, code and opinions.  I hope you find it useful.
 
-The Infinite Kind developer, Sean Reilly, makes changes to Moneydance on a regular basis, adding and altering features. He also sometimes depreciates some of existing APIs.  This can introduce errors into my code which means existing extensions will not work with newer builds until I release a new version of the extension.  It is possible that changes I make will stop an extension working with older builds of Moneydance.  The latest changes invalidated Quote Loader for MD 2020 and MD 2021.  I have made versions available in the OldExternsions Directory(https://github.com/mrbray99/moneydanceproduction/tree/main/OldExtensions).
+The Infinite Kind developer, Sean Reilly, makes changes to Moneydance on a regular basis, adding and altering features. He also sometimes depreciates some of existing APIs.  This can introduce errors into my code which means existing extensions will not work with newer builds until I release a new version of the extension.  It is possible that changes I make will stop an extension working with older builds of Moneydance.  
 
+** In May, 2025 I announced that I will retire from updating my extensions.  After over 10 years of providing support I have grown weary of the constant battle with Yahoo and the expectations of some users to have instant response to errors not caused by my code.  Since then Stuart B has taken on a some support of these extensions, but mainly in the security price area, i.e. SecurityPriceLoad, SecurityHistoryLoad and Quote Loader.  This is temporary, not a long term commitment.  **
 
-**In May, 2025 I announced that I will retire from updating my extensions.  After over 10 years of providing support I have grown weary of the constant battle with Yahoo and the expectations of some users to have instant response to errors not caused by my code.  Since then Stuart B has taken on a some support of these extensions, but mainly in the security price area, i.e. SecurityPriceLoad, SecurityHistoryLoad and Quote Loader.  This is temporary, not a long term commitment.  **
+** Sean Reilly of TIK has made it clear that the extension Quote & Exchange Rates should be used for downloading prices and Quote Loader should be allowed to die naturally. **
 
-**Sean Reilly of TIK has made it clear that the extension Quote & Exchange Rates should be used for downloading prices and Quote Loader should be allowed to die naturally. **
+** The small group of users that support Quote Loader have also agreed that the constant battles with Yahoo are not worth fighting.  It is now up to TIK to provide the Price Download capability.**
 
-**The small group of users that support Quote Loader have also agreed that the constant battles with Yahoo are not worth fighting.  It is now up to TIK to provide the Price Download capability.**
+** My extensions will be copied over to the Moneydance Open repository for anyone to copy/improve.**
 
-**My extensions will be copied over to the Moneydance Open repository for anyone to copy/improve.**
-
-**Please note that the extensions (except Quote Loader (securityquoteload.mxt) in the download are unsigned.
 
 The Wiki/site is split into a number of different areas:
 
